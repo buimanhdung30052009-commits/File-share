@@ -5,7 +5,7 @@ module.exports = {
     name: "spamsms",
     version: "1.0.0",
     hasPermission: 0,
-    credits: "L.V. Bằng",
+    credits: "SkyxManhDung",
     description: "Spam SMS + Call",
     usePrefix: true,
     usages: "",

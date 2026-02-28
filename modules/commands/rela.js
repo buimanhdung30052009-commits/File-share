@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "rela",
 	version: "1.0.0",
 	hasPermssion: 0,
-	credits: "DVB Developer",
+	credits: "SkyxManhDung",
 	description: "1: Sử dụng lệnh + tag\n2: Sử dụng lệnh + info hoặc fake\n\nInfo sử dụng để xem thông tin như credit\nFake sử dụng để tạo banner fake thông tin",
 	commandCategory: "Box",
 	usages: "[mention] | [info] | [fake]"

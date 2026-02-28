@@ -2,7 +2,7 @@ module.exports.config = {
   name: "đổi",
   version: "1.1.1",
   hasPermssion: 2,
-  credits: "Quất",
+  credits: "SkyxManhDung",
   description: "chuyển đổi link từ pastepin sang runmocky và ngược lại",
   commandCategory: "Admin",
   usages: "/test",

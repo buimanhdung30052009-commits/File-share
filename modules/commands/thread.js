@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "thread",
 	version: "1.0.5",
 	hasPermssion: 2,
-	credits: "Mirai Team",
+	credits: "SkyxManhDung",
 	description: "Cấm hoặc gỡ cấm nhóm",
 	commandCategory: "Admin",
 	usages: "[unban/ban/search] [ID or text] | [-b/-ub/-bc/-ubc/-s/-l/-i]",

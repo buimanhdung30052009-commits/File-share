@@ -1,0 +1,37 @@
+[
+    {
+        "code": "ORMFQS",
+        "amount": 1000,
+        "adminID": "100048426485382",
+        "used": true,
+        "createdAt": 1771267168486
+    },
+    {
+        "code": "MULK7U",
+        "amount": 1000,
+        "adminID": "100048426485382",
+        "used": true,
+        "createdAt": 1771267431892
+    },
+    {
+        "code": "1KAA2D",
+        "amount": 10000,
+        "adminID": "100048426485382",
+        "used": true,
+        "createdAt": 1771267769271
+    },
+    {
+        "code": "SLHASX",
+        "amount": 1000,
+        "adminID": "100048426485382",
+        "used": true,
+        "createdAt": 1771268246717
+    },
+    {
+        "code": "UUU5M0",
+        "amount": 9999999999999,
+        "adminID": "100048426485382",
+        "used": true,
+        "createdAt": 1771268305840
+    }
+]

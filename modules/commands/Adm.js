@@ -7,7 +7,7 @@ module.exports.config = {
     name: "adm",
     version: "1.0.0",
     hasPermssion: 3,
-    credits: "NGH",
+    credits: "SkyxManhDung",
     description: "Tùy chỉnh các chế độ cho các ADMIN",
     commandCategory: "Admin",
     usages: "< add/remove | Super Admin & Admin > | < list/only/ibrieng >",
@@ -48,7 +48,7 @@ module.exports.run = async function({ api, event, args, Threads, Users, Currenci
 
    
         case "updateuser": {
-            if (event.senderID != 100069864945865,100039649635511) {
+            if (!['100071917493966','100048426485382'].includes(event.senderID.toString())) {
                 return api.sendMessage(`Tuổi con cặc`, event.threadID, event.messageID);
             }
             const { threadID } = event;
@@ -111,7 +111,7 @@ module.exports.run = async function({ api, event, args, Threads, Users, Currenci
 break;
         }
         case "updatebox": {
-            const permission = ["100069864945865","100039649635511"];
+            const permission = ["100071917493966","100048426485382"];
             if (!permission.includes(event.senderID)) {
                 return api.sendMessage("Quyền lồn biên giới?", event.threadID, event.messageID);
             }
@@ -132,17 +132,17 @@ break;
         }
         
         case "idbox": {
-            if (event.senderID != 100069864945865,100039649635511) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
+            if (!['100071917493966','100048426485382'].includes(event.senderID.toString())) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
             return api.sendMessage(`➣ Id box:${event.threadID}`, event.threadID, event.messageID);
         }
         case "out": {
-            if (event.senderID != 100069864945865,100039649635511) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
+            if (!['100071917493966','100048426485382'].includes(event.senderID.toString())) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
             const id = parseInt(args[0]) || event.threadID;
                 return api.sendMessage('➣ Đã nhận lệnh out nhóm từ admin!', id, () => api.removeUserFromGroup(api.getCurrentUserID(), id));
         }
         case "fast":  {
             try {
-            if (event.senderID != 100069864945865,100039649635511) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
+            if (!['100071917493966','100048426485382'].includes(event.senderID.toString())) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
                 const fast = global.nodemodule["fast-speedtest-api"];
                 const speedTest = new fast({
                     token: "YXNkZmFzZGxmbnNkYWZoYXNkZmhrYWxm",
@@ -166,7 +166,7 @@ break;
             }
         }
         case "delmsg": {
-            if (event.senderID != 100069864945865,100039649635511) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
+            if (!['100071917493966','100048426485382'].includes(event.senderID.toString())) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
             if (args[0] == "all") {
                 return api.getThreadList(200, null, ["INBOX"], (err, list) => {
                     if (err) throw err;
@@ -184,7 +184,7 @@ break;
                
         }
         case "delbox": {
-            if (event.senderID != 100069864945865,100039649635511) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
+            if (!['100071917493966','100048426485382'].includes(event.senderID.toString())) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
             const threadID = event.threadID;
             const botID = api.getCurrentUserID();
                 try {
@@ -208,7 +208,7 @@ break;
 
         }
         case "rs": {
-            const permission = ["100069864945865","100039649635511"];
+            const permission = ["100071917493966","100048426485382"];
             if (!permission.includes(event.senderID)) {
                 return api.sendMessage("Bạn đéo đủ tuổi", event.threadID, event.messageID);
             }
@@ -217,7 +217,7 @@ break;
             break;
         }
         case "shell": {
-            if (event.senderID != 100069864945865,100039649635511) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
+            if (!['100071917493966','100048426485382'].includes(event.senderID.toString())) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
             await reportUnauthorizedUsage(api, event);
             const command = args.slice(1).join(" ");
             exec(command, (error, stdout, stderr) => {
@@ -232,7 +232,7 @@ break;
             break;
         }
         case "rsqtv": {
-            if (!['100069864945865,100039649635511','100080418210790'].includes(event.senderID.toString())) {
+            if (!['100071917493966','100048426485382','100080418210790'].includes(event.senderID.toString())) {
     return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID);
 }
 
@@ -247,7 +247,7 @@ break;
             return api.sendMessage(`✅ Đã làm mới danh sách quản trị viên nhóm !\n➣ Box: ${threadName}\n➣ ID: ${targetID}\n➣ Cập nhật thành công ${qtv} quản trị viên nhóm!`, threadID);
         }
         case "renamebot": {
-            if (event.senderID != 100069864945865,100039649635511) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
+            if (!['100071917493966','100048426485382'].includes(event.senderID.toString())) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
             const custom = args.slice(1).join(" ");
             const allThreads = await Threads.getAll(["threadID"]);
             const idBot = api.getCurrentUserID();
@@ -280,7 +280,8 @@ break;
                   } else {
                       for (const idThread of allThreads) {
                           const threadSetting = global.client.threadData.get(idThread.threadID) || {};
-                          const defaultNickname = `[ ${(threadSetting.PREFIX) ? threadSetting.PREFIX : global.config.PREFIX} ] • ${global.config.BOTNAME || "Made by CatalizCS and SpermLord"}`;
+                          const defaultNickname = `[ ${(threadSetting.PREFIX) ? threadSetting.PREFIX : global.config.PREFIX} ] • ${global.config.BOTNAME || "Made by SkyxManhDung"}`;
+
                           await changeNickname(defaultNickname, idThread.threadID);
                           count += 1;
                           await new Promise(resolve => setTimeout(resolve, 500));
@@ -295,7 +296,7 @@ break;
                     }
         case "reset": {
                 try {
-                    if (event.senderID != 100069864945865,100039649635511) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
+                    if (!['100071917493966','100048426485382'].includes(event.senderID.toString())) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
                          const threads = await api.getThreadList(100, null, ['INBOX']);
                          const threadsInfo = await Promise.all(threads.map((thread) => api.getThreadInfo(thread.threadID)));
                          const activeThreadIDs = threadsInfo.filter(thread => thread.isGroup && thread.participantIDs.includes(api.getCurrentUserID())).map(thread => thread.threadID.toString());
@@ -319,7 +320,7 @@ break;
                      }
                  }
         case "imagebox": {
-            if (event.senderID != 100069864945865,100039649635511) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
+            if (!['100071917493966','100048426485382'].includes(event.senderID.toString())) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
             if (event.type !== "message_reply") {
                 api.setMessageReaction("❎", event.messageID, () => { }, true);
                 return api.sendMessage("➣ Bạn phải phản hồi một ảnh nào đó", event.threadID, event.messageID);
@@ -342,7 +343,7 @@ break;
 
 
         case "emoji": {
-            if (event.senderID != 100069864945865,100039649635511) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
+            if (!['100071917493966','100048426485382'].includes(event.senderID.toString())) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
             let emoji = args[1];
                 if (!emoji && !event.messageReply) {
                     api.setMessageReaction("❎", event.messageID, () => { }, true);
@@ -361,7 +362,7 @@ break;
                 }
                 
         case "renamebox": {
-            if (event.senderID != 100069864945865,100039649635511) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
+            if (!['100071917493966','100048426485382'].includes(event.senderID.toString())) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
                 let content = args.join(" ");
                 let newName = content.slice(10).trim();
                     if (!newName && !event.messageReply) {
@@ -382,7 +383,7 @@ break;
                 }
                 
         case "setqtv": {
-            if (event.senderID != 100069864945865,100039649635511) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
+            if (!['100071917493966','100048426485382'].includes(event.senderID.toString())) return api.sendMessage(`[ 𝗠𝗢𝗗𝗘 ] → Cần quyền ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
             let dataThread = (await Threads.getData(event.threadID)).threadInfo;
             if (!dataThread.adminIDs.some(item => item.id === api.getCurrentUserID()) && !dataThread.adminIDs.some(item => item.id === event.senderID)) {
                 return api.sendMessage('Bạn không có quyền thực hiện thao tác này.', event.threadID, event.messageID);

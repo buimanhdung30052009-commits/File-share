@@ -2,7 +2,7 @@ this.config = {
   name: "check",
   version: "1.0.1",
   hasPermssion: 0,
-  credits: "DungUwU && Nghĩa",
+  credits: "SkyxManhDung",
   description: "Check tương tác ngày/tuần/toàn bộ",
   commandCategory: "Box",
   usages: "[all/week/day]",

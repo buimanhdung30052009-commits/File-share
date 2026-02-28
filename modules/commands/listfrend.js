@@ -2,7 +2,7 @@ module.exports.config = {
   name: "listfriend",
   version: "1.0.0",
   hasPermssion: 2,
-  credits: "ManhG",
+  credits: "SkyxManhDung",
   description: "Xem thông tin bạn bè/Xoá bạn bè bằng cách reply",
   commandCategory: "Admin",
   usages: "",

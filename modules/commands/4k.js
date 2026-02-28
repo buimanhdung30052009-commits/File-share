@@ -6,7 +6,7 @@ module.exports.config = {
     name: "4k",
     version: "1.0.2",
     hasPermssion: 0,
-    credits: "Satoru",
+    credits: "SkyxManhDung",
     description: "Làm nét ảnh bằng AI",
     commandCategory: "Box",
     cooldowns: 5,

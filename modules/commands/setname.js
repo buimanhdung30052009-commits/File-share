@@ -6,7 +6,7 @@ module.exports.config = {
     version: "5.0.0",
     hasPermssion: 0,
     Rent: 1,
-    credits: "Vtuan | Cthinh | Satoru",
+    credits: "SkyxManhDung",
     description: "Đổi biệt danh trong nhóm của bạn hoặc của người bạn tag",
     commandCategory: "Box",
     usages: "[trống/reply/tag/all] + [name]",

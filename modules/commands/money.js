@@ -2,7 +2,7 @@ module.exports.config = {
  name: "money",
  version: "1.0.0",
  hasPermssion: 0,
- credits: "NGH",
+ credits: "SkyxManhDung",
  description: "Kiểm tra và quản lý tiền cho bản thân hoặc người khác",
  commandCategory: "Money",
  usages: "check [Tag] | + <số tiền> <Tag> | - <số tiền> <Tag> | del <Tag> | reset |",

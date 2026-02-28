@@ -2,7 +2,7 @@ module.exports.config = {
   name: "autoban",
   version: "1.0.0",
   hasPermssion: 3,
-  credits: "ManhG",
+  credits: "SkyxManhDung",
   description: "Người chửi bot sẽ tự động bị ban khỏi hệ thống <3",
   commandCategory: "Admin",
   usages: "",

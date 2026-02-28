@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "gỡ",
 	version: "1.0.0", 
 	hasPermssion: 0,
-	credits: "HungCatMoi",
+	credits: "SkyxManhDung",
 	description: "Gỡ tin nhắn của Bot",
 	commandCategory: "Group", 
 	usages: "gỡ",

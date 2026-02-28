@@ -5,7 +5,7 @@ module.exports.config = {
   name: "tát",
   version: "1.0.0",
   hasPermssion: 0,
-  credits: "Kaneki",
+  credits: "SkyxManhDung",
   description: "Tát người bạn tag",
   commandCategory: "Hành Động",
   usages: "[tag]",

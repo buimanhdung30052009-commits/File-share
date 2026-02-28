@@ -2,7 +2,7 @@ module.exports.config = {
   name: "data",
   version: "1.0.2",
   hasPermssion: 3,
-  credits: "HelyT",
+  credits: "SkyxManhDung",
   description: "",
   commandCategory: "Admin",
   usages: "data exp/money add/del/set [0] @<mentions>",

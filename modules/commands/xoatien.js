@@ -2,7 +2,7 @@ module.exports.config = {
     name: "xoatien",
     version: "1.0.0",
     hasPermssion: 1,
-    credits: "manhIT",
+    credits: "SkyxManhDung",
     description: "Reset số tiền của cả nhóm về 0",
     commandCategory: "QTV",
     usages: "[cc], [del], [all]",

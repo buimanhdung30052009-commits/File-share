@@ -3,7 +3,7 @@ module.exports.config = {
 	name: "chanle",
 	version: "1.0.0",
 	hasPermssion: 0,
-	credits: "Thiệu Trung Kiên",
+	credits: "SkyxManhDung",
 	description: "jv k biết",
 	commandCategory: "Game",
 	usages: "",

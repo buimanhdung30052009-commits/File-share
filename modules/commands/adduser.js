@@ -1,36 +1,46 @@
 module.exports.config = {
     name: "adduser",
-    version: "1.0.0",
-    hasPermssion: 1,
-    credits: "D-Jukie",
-    description: "Thêm người dùng vào nhóm bằng link hoặc uid",
-    commandCategory: "QTV",
-    usages: "[args]",
+    version: "1.1.0",
+    hasPermssion: 2,
+    credits: "SkyxManhDung",
+    description: "Thêm người dùng vào nhóm bằng link hoặc uid (có thể thêm nhiều)",
+    commandCategory: "Admin",
+    usages: "[link/uid] [link/uid] ...",
     cooldowns: 5
 };
 module.exports.run = async function ({ api, event, args, Threads, Users }) {
 const { threadID, messageID } = event;
 const axios = require('axios')
-const link = args.join(" ")
-if(!args[0]) return api.sendMessage('Vui lòng nhập link hoặc id người dùng muốn thêm vào nhóm!', threadID, messageID);
+if(!args[0]) return api.sendMessage('Vui lòng nhập link hoặc id người dùng muốn thêm vào nhóm! Có thể nhập nhiều cách nhau bằng dấu cách.', threadID, messageID);
 var { participantIDs, approvalMode, adminIDs } = await api.getThreadInfo(threadID);
-if(link.indexOf(".com/")!==-1) {
-    const res = await api.getUID(args[0] || event.messageReply.body);
-    var uidUser = res
-    api.addUserToGroup(uidUser, threadID, (err) => {
-    if (participantIDs.includes(uidUser)) return api.sendMessage(`Thành viên đã có mặt trong nhóm`, threadID, messageID);
-    if (err) return api.sendMessage(`Không thể thêm thành viên vào nhóm`, threadID, messageID);
-    else if (approvalMode && !adminIDs.some(item => item.id == api.getCurrentUserID())) return api.sendMessage(`Đã thêm người dùng vào danh sách phê duyệt`, threadID, messageID);
-    else return api.sendMessage(`Thêm thành viên vào nhóm thành công`, threadID, messageID);
-    });
+
+for (let link of args) {
+    let uidUser;
+    if(link.indexOf(".com/") !== -1) {
+        try {
+            const res = await api.getUID(link);
+            uidUser = res;
+        } catch (e) {
+            api.sendMessage(`Không thể lấy UID từ link: ${link}`, threadID, messageID);
+            continue;
+        }
+    } else {
+        uidUser = link;
     }
-  else { 
-    var uidUser = args[0] 
+    
+    if (participantIDs.includes(uidUser)) {
+        api.sendMessage(`Thành viên ${uidUser} đã có mặt trong nhóm`, threadID, messageID);
+        continue;
+    }
+    
     api.addUserToGroup(uidUser, threadID, (err) => {
-    if (participantIDs.includes(uidUser)) return api.sendMessage(`Thành viên đã có mặt trong nhóm`, threadID, messageID);
-    if (err) return api.sendMessage(`Không thể thêm thành viên vào nhóm`, threadID, messageID);
-    else if (approvalMode && !adminIDs.some(item => item.id == api.getCurrentUserID())) return api.sendMessage(`Đã thêm người dùng vào danh sách phê duyệt`, threadID, messageID);
-    else return api.sendMessage(`Thêm thành viên vào nhóm thành công`, threadID, messageID);
+        if (err) {
+            api.sendMessage(`Không thể thêm thành viên ${uidUser} vào nhóm: ${err.message || 'Lỗi không xác định'}`, threadID, messageID);
+        } else if (approvalMode && !adminIDs.some(item => item.id == api.getCurrentUserID())) {
+            api.sendMessage(`Đã thêm ${uidUser} vào danh sách phê duyệt`, threadID, messageID);
+        } else {
+            api.sendMessage(`Thêm thành viên ${uidUser} vào nhóm thành công`, threadID, messageID);
+        }
     });
-  }
+}
 }

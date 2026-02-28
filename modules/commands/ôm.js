@@ -5,7 +5,7 @@ module.exports.config = {
   name: "ôm",
   version: "1.0.0",
   hasPermssion: 0,
-  credits: "Lê Định Mod",
+  credits: "SkyxManhDung",
   description: "ôm người Bạn Muốn",
   commandCategory: "Hành Động",
   usages: "@tag",

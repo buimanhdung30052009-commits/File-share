@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "spamban",
 	version: "1.0.0",
 	hasPermssion: 3, 
-	credits: "NTKhang",//Mod by H.Thanh
+	credits: "SkyxManhDung",//Mod by H.Thanh
 	description: "Tự động ban người dùng nếu spam bot ( random ảnh )",
 	commandCategory: "Admin",
 	usages: "Tự động bị ban",

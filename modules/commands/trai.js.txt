@@ -3,7 +3,7 @@ this.config = {
     name: "trai",
     version: "1.0.0",
     hasPermssion: 0,
-    credits: "DC-Nam",
+    credits: "SkyxManhDung",
     description: "trai ",
     commandCategory: "Tiện ích",
     usages: "",

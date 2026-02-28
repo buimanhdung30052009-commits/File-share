@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "daily",
 	version: "1.0.2",
 	hasPermssion: 0,
-	credits: "Mirai Team",
+	credits: "SkyxManhDung",
 	description: "Nhận 1000000 đô mỗi ngày!",
 	commandCategory: "Money",
     cooldowns: 5,

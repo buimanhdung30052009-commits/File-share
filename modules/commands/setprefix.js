@@ -4,7 +4,7 @@ module.exports.config = {
 	name: "setprefix",
 	version: "1.0.1",
 	hasPermssion: 1,
-	credits: "Mirai Team",//Mod By Huykaiser❤️
+	credits: "SkyxManhDung",//Mod By Huykaiser❤️
 	description: "Đặt lại prefix của nhóm",//đổi luôn biệt danh bot
 	commandCategory: "QTV",
 	usages: "[prefix/reset]",

@@ -5,7 +5,7 @@ module.exports.config = {
   name: "log",
   eventType: ["log:unsubscribe", "log:subscribe", "log:thread-name"],
   version: "1.0.0",
-  credits: "Tpk",
+  credits: "SkyxManhDung",
   description: "Ghi lại thông báo các hoạt động của bot!",
   envConfig: {
     enable: true,

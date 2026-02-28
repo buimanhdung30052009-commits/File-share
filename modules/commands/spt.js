@@ -15,7 +15,7 @@ module.exports.config = {
   name: "spt",
   version: "1.0.6",
   hasPermssion: 0,
-  credits: "Satoru",
+  credits: "SkyxManhDung",
   description: "Tìm kiếm, hiển thị thông tin và phát nhạc từ Spotify",
   commandCategory: "Nhạc",
   usages: "[tên bài hát]",

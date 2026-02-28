@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "delmsg",
 	version: "1.0.0",
 	hasPermssion: 3,
-	credits: "D-Jukie",
+	credits: "SkyxManhDung",
 	description: "Xóa tất cả tin nhắn trên acc bot",
 	commandCategory: "Admin",
 	usages: "[thread/all]",

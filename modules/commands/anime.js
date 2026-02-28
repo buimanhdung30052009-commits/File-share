@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "anime",
 	version: "1.0.0",
 	hasPermssion: 0,
-	credits: "ZiaRein",
+	credits: "SkyxManhDung",
 	description: "Search Anime from Myanimelist",
 	commandCategory: "Tiện ích",
 	usages: "[name of anime]",

@@ -2,7 +2,7 @@ module.exports.config = {
     name: "nonkydieu",
     version: "3.0.0",
     hasPermssion: 0,
-    credits: "SATORU",
+    credits: "SkyxManhDung",
     description: "Game Chiếc nón kỳ diệu nhiều người chơi",
     commandCategory: "Game",
     usages: "nonkydieu [start/join/begin/end/category]",
@@ -353,7 +353,7 @@ async function drawGame(ctx, gameData, Users) {
     ctx.font = "20px Arial";
     ctx.fillStyle = "rgba(255, 255, 255, 0.5)";
     ctx.textAlign = "right";
-    ctx.fillText("© SATORU", 1150, 770);
+    ctx.fillText("© SkyxManhDung", 1150, 770);
 }
 async function drawPlayerPanel(ctx, gameData, Users) {
     const panel = gameConfig.layout.playerPanel;
@@ -628,7 +628,7 @@ async function drawVictoryScreen(ctx, winner, word, category, Users) {
     ctx.font = "bold 24px Arial";
     ctx.fillStyle = "rgba(255, 255, 255, 0.5)";
     ctx.textAlign = "right";
-    ctx.fillText("© SATORU", 1150, 770);
+    ctx.fillText("© SkyxManhDung", 1150, 770);
 }
 
 function drawWheel(ctx, gameData) {

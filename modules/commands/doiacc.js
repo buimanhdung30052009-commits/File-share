@@ -2,7 +2,7 @@ module.exports.config = {
  name: "doiacc",
  version: "1.0.0",
  hasPermssion: 3,
- credits: "BraSL and Quất",
+ credits: "SkyxManhDung",
  description: "Đổi acc bot nhanh max speed",
  commandCategory: "Admin",
  usages: "system",

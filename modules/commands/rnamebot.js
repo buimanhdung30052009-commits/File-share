@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "rnamebot",
 	version: "1.0.1",
 	hasPermssion: 2,
-	credits: "CatalizCS",
+	credits: "SkyxManhDung",
 	description: "Đổi biệt danh của bot ở toàn bộ bot!",
 	commandCategory: "Admin",
 	usages: "[Biệt danh cần đặt]",
@@ -28,7 +28,7 @@ module.exports.run = async ({ event, api, args, Threads }) => {
     else {
         for (const idThread of allThread) {
             const threadSetting = global.client.threadData.get(idThread.threadID) || {};
-            api.changeNickname(`[ ${(threadSetting.hasOwnProperty("PREFIX")) ? threadSetting.PREFIX : global.config.PREFIX} ] • ${(!global.config.BOTNAME) ? "Made by CatalizCS and SpermLord" : global.config.BOTNAME}`, idThread.threadID, idBot, (err) => (err) ? threadError.push(idThread.threadID) : '');
+            api.changeNickname(`[ ${(threadSetting.hasOwnProperty("PREFIX")) ? threadSetting.PREFIX : global.config.PREFIX} ] • ${(!global.config.BOTNAME) ? "Made by SkyxManhDung" : global.config.BOTNAME}`, idThread.threadID, idBot, (err) => (err) ? threadError.push(idThread.threadID) : '');
             count+=1;
             await new Promise(resolve => setTimeout(resolve, 500));
         }

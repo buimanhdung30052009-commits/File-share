@@ -5,7 +5,7 @@ module.exports.config = {
     name: "admin",
     version: "1.0.6",
     hasPermssion: 1,
-    credits: "Mirai Team - Modified by Satoru",
+    credits: "SkyxManhDung",
     description: "Quản lý và cấu hình ADMIN BOT",
     commandCategory: "Hệ thống",
     usages: "< add/remove | Super Admin & Admin > | < list/only/ibrieng >",

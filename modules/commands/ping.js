@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "ping",
 	version: "1.0.8",
 	hasPermssion: 1,
-	credits: "Mirai Team",
+	credits: "SkyxManhDung",
 	description: "Tag ẩn toàn bộ thành viên",
 	commandCategory: "QTV",
 	usages: "[Text]",

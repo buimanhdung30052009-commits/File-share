@@ -4,7 +4,7 @@ module.exports.config = {
     name: "search",
     version: "1.0.0",
     hasPermssion: 0,
-    credits: "!", // chỉnh sửa lại bởi Blue
+    credits: "SkyxManhDung", // chỉnh sửa lại bởi Blue
     description: "Tìm kiếm trên trình duyệt Chrome với từ khóa được cung cấp",
     commandCategory: "Tiện ích",
     usages: "",

@@ -3,7 +3,7 @@ module.exports.config = {
     name: "phantich",
     version: "1.0.0",
     hasPermssion: 0,
-    credits: "Dũngkon",
+    credits: "SkyxManhDung",
     description: "Phân tích avatar của bạn",
     commandCategory: "Box",
     usages: "phantich reply/@tag",

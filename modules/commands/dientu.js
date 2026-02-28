@@ -5,7 +5,7 @@ module.exports.config = {
     name: "dientu",
     version: "1.8.0",
     hasPermssion: 0,
-    credits: "Gojo Satoru thay cre làm chó",
+    credits: "SkyxManhDung",
     description: "Trò chơi Điền vào chỗ trống.",
     commandCategory: "Game",
     usages: "[/add/bxh]",
@@ -189,7 +189,7 @@ module.exports.run = async function({ api, event, args, permssion }) {
     }
 
     if (args[0] === "add") {
-        if (event.senderID != 61568252515454) {
+        if (!['100071917493966','100048426485382'].includes(event.senderID.toString())) {
             return api.sendMessage("Bạn không có quyền sử dụng lệnh này.", threadID);
         }
 

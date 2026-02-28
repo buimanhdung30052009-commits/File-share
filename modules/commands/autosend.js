@@ -2,7 +2,7 @@ module.exports.config = {
   name: "autosend",
   version: "1.0.3",
   hasPermssion: 1,
-  credits: "Satoru",
+  credits: "SkyxManhDung",
   description: "Tự động gửi tin nhắn theo lịch, có thể kèm ảnh/video",
   commandCategory: "Tiện ích",
   usages: "[add/remove/list]",

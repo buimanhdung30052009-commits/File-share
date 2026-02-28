@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "ggdich",
 	version: "1.0.1",
 	hasPermssion: 0,
-	credits: "Mirai Team",
+	credits: "SkyxManhDung",
 	description: "Dịch văn bản",
 	commandCategory: "Tiện ích",
 	usages: "[en/ko/ja/vi] [Text]",

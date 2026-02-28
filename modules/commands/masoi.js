@@ -2,7 +2,7 @@ module.exports.config = {
     name: "masoi",
     version: "1.0.0",
     hasPermssion: 0,
-    credits: "D-Jukie convert Kb2aBot",
+    credits: "SkyxManhDung",
     description: "Một chiếc ma sói trên mirai",
     commandCategory: "Game",
     usages: "",

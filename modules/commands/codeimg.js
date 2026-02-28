@@ -8,7 +8,7 @@ module.exports.config = {
     name: "codeimg",
     version: "2.2.0",
     hasPermssion: 0,
-    credits: "Gpt",
+    credits: "SkyxManhDung",
     description: "Tạo hình ảnh từ code hoặc file",
     commandCategory: "Tiện ích",
     usages: "",

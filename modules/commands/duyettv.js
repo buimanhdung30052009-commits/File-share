@@ -2,7 +2,7 @@ module.exports.config = {
     name: "duyettv",
     version: "1.0.0",
     hasPermssion: 1,
-    credits: "KIÊN", 
+    credits: "SkyxManhDung", 
     description: "duyệt",
     commandCategory: "QTV",
     usages: "",

@@ -23,6 +23,24 @@ module.exports.run = async function({ api, event, args, permssion }) {
   const adminIDs = await getThreadAdminIDs(api, tid);
   const isGroupAdmin = adminIDs.includes(sid);
 
+  // Kiểm tra key bot cho user
+  const fs = require("fs-extra");
+  const path = require("path");
+  const keyFile = path.join(__dirname, "data/keybot.json");
+  let keys = [];
+  if (fs.existsSync(keyFile)) {
+    keys = JSON.parse(fs.readFileSync(keyFile, "utf-8"));
+  }
+  const userKey = keys.find(k => k.uid == sid && k.expire > Date.now());
+  let hsdStatus = "Chưa thuê bot";
+  if (userKey) {
+    const daysLeft = Math.ceil((userKey.expire - Date.now()) / (24 * 60 * 60 * 1000));
+    hsdStatus = `Còn ${daysLeft} ngày`;
+  }
+
+  const botName = global.config.BOTNAME || "Bot";
+  const header = `[ ${global.config.PREFIX} ] • ${botName} | HSD: ${hsdStatus}`;
+
   if (args.length >= 1) {
     if (args[0].toLowerCase() === 'all') {
       return sendFullCommandList(send, tid, mid, isAdmin, isGroupAdmin, permssion);
@@ -47,7 +65,7 @@ module.exports.run = async function({ api, event, args, permssion }) {
   } else {
     const data = commandsGroup(permssion, isGroupAdmin);
     const icons = getRandomIcons(data.length);
-    let txt = '╭━━━『 🌟 Menu 🌟 』━━╮\n';
+    let txt = `╭━━━『 ${header} 』━━╮\n`;
     for (let i = 0; i < data.length; i++) {
       const { commandCategory, commandsName } = data[i];
       txt += `┃ ${i + 1}. ${icons[i]} ${commandCategory}: ${commandsName.length} lệnh\n`;

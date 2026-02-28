@@ -1,0 +1,18 @@
+{
+  "100048426485382": {
+    "userID": "100048426485382",
+    "hp": 99,
+    "maxHp": 100,
+    "energy": 0,
+    "maxEnergy": 100,
+    "hunger": 100,
+    "stress": 10,
+    "disease": null,
+    "diseaseDay": 0,
+    "lastEat": 1770667922682,
+    "lastSleep": 1770667922682,
+    "lastDoctor": 1770667922682,
+    "createdAt": 1770667922682,
+    "status": "rất đói"
+  }
+}

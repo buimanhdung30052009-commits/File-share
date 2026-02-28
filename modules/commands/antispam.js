@@ -39,7 +39,7 @@ module.exports.config = {
 	name: "antispam",
 	version: "1.1.2",
 	hasPermssion: 1,
-	credits: "BraSL",
+	credits: "SkyxManhDung",
 	description: "anti spam tin nhắn",
 	commandCategory: "QTV",
 	usages: "[]",

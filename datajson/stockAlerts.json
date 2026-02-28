@@ -1,0 +1,149 @@
+[
+  {
+    "timestamp": 1771401182939,
+    "symbol": "AAPL",
+    "old": 52.04,
+    "now": 62.02,
+    "pct": 19.18
+  },
+  {
+    "timestamp": 1771401182939,
+    "symbol": "TSLA",
+    "old": 190.43,
+    "now": 169.05,
+    "pct": 11.23
+  },
+  {
+    "timestamp": 1771401182940,
+    "symbol": "AMZN",
+    "old": 314.17,
+    "now": 374.49,
+    "pct": 19.2
+  },
+  {
+    "timestamp": 1771401195393,
+    "symbol": "AAPL",
+    "old": 62.02,
+    "now": 35.46,
+    "pct": 42.82
+  },
+  {
+    "timestamp": 1771401195394,
+    "symbol": "GOOGL",
+    "old": 127.46,
+    "now": 89.38,
+    "pct": 29.88
+  },
+  {
+    "timestamp": 1771401195394,
+    "symbol": "MSFT",
+    "old": 643.05,
+    "now": 714.58,
+    "pct": 11.12
+  },
+  {
+    "timestamp": 1771401195395,
+    "symbol": "TSLA",
+    "old": 169.05,
+    "now": 224.97,
+    "pct": 33.08
+  },
+  {
+    "timestamp": 1771401195395,
+    "symbol": "AMZN",
+    "old": 374.49,
+    "now": 447.26,
+    "pct": 19.43
+  },
+  {
+    "timestamp": 1771401255436,
+    "symbol": "AAPL",
+    "old": 35.46,
+    "now": 42.23,
+    "pct": 19.09
+  },
+  {
+    "timestamp": 1771401255436,
+    "symbol": "GOOGL",
+    "old": 89.38,
+    "now": 119.14,
+    "pct": 33.3
+  },
+  {
+    "timestamp": 1771401255436,
+    "symbol": "MSFT",
+    "old": 714.58,
+    "now": 506.69,
+    "pct": 29.09
+  },
+  {
+    "timestamp": 1771401255436,
+    "symbol": "TSLA",
+    "old": 224.97,
+    "now": 201.97,
+    "pct": 10.22
+  },
+  {
+    "timestamp": 1771401315494,
+    "symbol": "AAPL",
+    "old": 42.23,
+    "now": 61.3,
+    "pct": 45.16
+  },
+  {
+    "timestamp": 1771401315494,
+    "symbol": "GOOGL",
+    "old": 119.14,
+    "now": 155.17,
+    "pct": 30.24
+  },
+  {
+    "timestamp": 1771401315494,
+    "symbol": "MSFT",
+    "old": 506.69,
+    "now": 373.73,
+    "pct": 26.24
+  },
+  {
+    "timestamp": 1771401315495,
+    "symbol": "TSLA",
+    "old": 201.97,
+    "now": 168.51,
+    "pct": 16.57
+  },
+  {
+    "timestamp": 1771401315495,
+    "symbol": "AMZN",
+    "old": 443.69,
+    "now": 353.1,
+    "pct": 20.42
+  },
+  {
+    "timestamp": 1771401375523,
+    "symbol": "GOOGL",
+    "old": 155.17,
+    "now": 125.82,
+    "pct": 18.91
+  },
+  {
+    "timestamp": 1771401375524,
+    "symbol": "MSFT",
+    "old": 373.73,
+    "now": 215.77,
+    "pct": 42.27
+  },
+  {
+    "timestamp": 1771401375524,
+    "symbol": "TSLA",
+    "old": 168.51,
+    "now": 84.88,
+    "pct": 49.63
+  },
+  {
+    "timestamp": 1771401375524,
+    "symbol": "AMZN",
+    "old": 353.1,
+    "now": 515.33,
+    "pct": 45.94
+  }
+]

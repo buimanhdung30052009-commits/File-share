@@ -2,7 +2,7 @@ module.exports.config = {
     name: "tapngon",
     version: "1.0.0",
     hasPermssion: 1,
-    credits: "...",
+    credits: "SkyxManhDung",
     description: "táp chết con mẹ nó luôn, đừng đùa với lửa, bố mày táp chết con đĩ mẹ mà luôn",
     commandCategory: "QTV",
     usages: "tapngon @mention",

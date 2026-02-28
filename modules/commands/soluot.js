@@ -2,7 +2,7 @@ module.exports.config = {
          name: "soluot", 
          version: "1.0.0", 
          hasPermssion: 0, 
-         credits: "D-Jukie", 
+         credits: "SkyxManhDung", 
          description: "Tạo danh sách chữ theo số thứ tự ví dụ: 1 Qhuy/2 Qhuy!", 
          commandCategory: "Box", 
          usages: ".../nội dung/|/số lượng", 

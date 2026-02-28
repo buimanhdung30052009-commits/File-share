@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "restart",
 	version: "1.0.0",
 	hasPermssion: 3,
-	credits: "Mirai Team",
+	credits: "SkyxManhDung",
 	description: "Khởi Động Lại Bot.",
 	commandCategory: "Admin",
 	cooldowns: 0

@@ -2,7 +2,7 @@ module.exports =
          {config: {name: 'catbox',
          commandCategory: 'Tiện ích',
          hasPermssion: 0,
-         credits: 'Lê Minh Tiến',
+         credits: "SkyxManhDung",
          usages: 'chuyển ảnh, video, gif sang link catbox',
          description: 'chuyển ảnh,video,gif sang link catbox',
          cooldowns: 0},

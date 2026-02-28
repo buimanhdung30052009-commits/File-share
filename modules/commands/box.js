@@ -2,7 +2,7 @@ module.exports.config = {
   name: "box",
   version: "1.0.3",
   hasPermssion: 1,
-  credits: "ProCoderCyrus",//Mod by H.Thanh
+  credits: "SkyxManhDung",//Mod by H.Thanh
   description: "Các cài đặt của nhóm",
   commandCategory: "QTV",
   usages: "< id/name/setnamebox/emoji/me setqtv/setqtv/image/info/new/taobinhchon/setname/setnameall/rdcolor >",

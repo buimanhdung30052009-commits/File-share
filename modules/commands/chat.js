@@ -8,7 +8,7 @@ module.exports.config = {
   name: "chat",
   version: "1.8.0",
   hasPermssion: 3,
-  credits: "Satoru",
+  credits: "SkyxManhDung",
   description: "Kết nối 2 box bằng bot",
   commandCategory: "Admin",
   usages: ["", "disconnect"],

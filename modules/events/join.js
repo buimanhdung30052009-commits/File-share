@@ -7,7 +7,7 @@ module.exports.config = {
     name: "joinNoti",
     eventType: ["log:subscribe"],
     version: "1.0.5",
-    credits: "Mirai Team & Modified by Satoru",
+    credits: "SkyxManhDung",
     description: "Thông báo bot hoặc người vào nhóm có random gif/ảnh/video",
     dependencies: {
         "fs-extra": "",
@@ -28,7 +28,7 @@ module.exports.run = async function({ api, event, Users, Threads }) {
         let newNickname = rentalData ? `${rentalData.time_end}` : "Chưa thuê bot";
         let threadSetting = global.data.threadData.get(threadID) || {};
         let prefix = threadSetting.PREFIX || PREFIX;
-        api.changeNickname(`[ ${prefix} ] • ${(!global.config.BOTNAME) ? "Made by Satoru" : global.config.BOTNAME} | HSD: ${newNickname}`, threadID, api.getCurrentUserID());
+        api.changeNickname(`[ ${prefix} ] • ${(!global.config.BOTNAME) ? "Made by SkyxManhDung" : global.config.BOTNAME} | HSD: ${newNickname}`, threadID, api.getCurrentUserID());
         const fs = require("fs");
         var mlg = "🌐 Kết Nối Thành Công!\n🎊 Hãy bắt đầu dùng những lệnh dưới đây để làm quen!\n─────────────────\n👉 /menu (xem danh sách toàn bộ lệnh)\n👉/check (kiểm tra tin nhắn)\n👉/setname để đặt biệt danh\n👉/anti bật bảo vệ nhóm.\n─────────────────\n💥 dùng lệnh chậm thôi nhé.\n Liên hệ facebook Admin bên dưới để được duyệt bot !";
         api.shareContact(mlg, global.config.NDH[0], event.threadID);

@@ -6,7 +6,7 @@ module.exports.config = {
     name: "cmd",
     version: "1.2.7",
     hasPermssion: 3,
-    credits: "Mirai Team",
+    credits: "SkyxManhDung",
     description: "Quản lý/Kiểm soát toàn bộ module của bot",
     commandCategory: "Admin",
     usages: "[load/unload/loadAll/unloadAll] [tên module]",

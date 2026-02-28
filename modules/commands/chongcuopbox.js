@@ -1,7 +1,7 @@
 module.exports.config = {
  name: "chongcuopbox",
  version: "1.0.0",
- credits: "D-Jukie",
+ credits: "SkyxManhDung",
  hasPermssion: 1,
  description: "Ngăn chặn việc thay đổi admin",
  usages: "",

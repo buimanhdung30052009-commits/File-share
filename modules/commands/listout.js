@@ -5,7 +5,7 @@ module.exports.config = {
     name: "listout",
     version: "1.0.0",
     hasPermssion: 1,
-    credits: "Gojo",
+    credits: "SkyxManhDung",
     description: "Kiểm tra và xóa danh sách người đã rời nhóm",
     commandCategory: "QTV",
     usages: "[del]",

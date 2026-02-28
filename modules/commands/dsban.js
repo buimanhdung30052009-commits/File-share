@@ -6,7 +6,7 @@ module.exports.config = {
   name: "dsban",
   version: "1.0.5",
   hasPermssion: 1,
-  credits: "Gojo",
+  credits: "SkyxManhDung",
   description: "Xem danh sách các lệnh, người dùng và nhóm bị cấm (có thông tin chi tiết)",
   commandCategory: "QTV",
   usages: "[all/cmd/user/thread] | Reply số thứ tự để gỡ đơn lẻ hoặc 'all' để gỡ tất cả",

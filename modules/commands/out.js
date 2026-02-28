@@ -2,7 +2,7 @@ module.exports.config = {
     name: "out",
     version: "1.0.0",
     hasPermssion: 2,
-    credits: "Sang Nguyễn",// không phải của tôi đâu xàm l đó
+    credits: "SkyxManhDung",// không phải của tôi đâu xàm l đó
     description: "out box",
     commandCategory: "Admin",
     usages: "/[tid]",

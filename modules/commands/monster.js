@@ -2,7 +2,7 @@ module.exports.config = {
     name: "monster",
     version: "6.0.0",
     hasPermssion: 0,
-    credits: "D-Jukie - Heo Rừng rmk Niiozic",
+    credits: "SkyxManhDung",
     description: "Leak con cak",
     commandCategory: "Game",
     usages: "[tag]",

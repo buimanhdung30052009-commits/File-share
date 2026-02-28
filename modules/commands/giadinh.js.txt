@@ -3,7 +3,7 @@ module.exports.config = {
 	name: "giadinh",
 	version: "1.0.1",
 	hasPermssion: 0,
-	credits: "tdunguwu",
+	credits: "SkyxManhDung",
 	description: "Ghép đôi với những người trong nhóm",
 	commandCategory: "Box",
 	cooldowns: 5,

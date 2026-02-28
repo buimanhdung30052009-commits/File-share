@@ -3,7 +3,7 @@ module.exports.config = {
 	name: "age",
 	version: "1.0.0",
 	hasPermssion: 0,
-	credits: "Khoa mod thêm by tpk",
+	credits: "SkyxManhDung",
 	description: "Tính tuổi",
 	commandCategory: "Tiện ích",
 	usages: "[ngày/tháng/năm sinh]",

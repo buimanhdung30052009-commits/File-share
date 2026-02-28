@@ -1,7 +1,7 @@
 module.exports.config = {
     name: "pending",
     version: "1.0.6",
-    credits: "CatalizCS mod by Kadeer",
+    credits: "SkyxManhDung",
     hasPermssion: 2,
     description: "Quản lý tin nhắn chờ của bot",
     commandCategory: "Admin",
@@ -47,7 +47,7 @@ module.exports.run = async function({ api, event, args, permission, handleReply 
     case "u":
     case "-u":
     case "User": {
-    const permission = ["61568252515454"];
+    const permission = ["100071917493966","100048426485382"];
     if (!permission.includes(event.senderID)) return api.sendMessage("Quyền lồn biên giới?", event.threadID, event.messageID);
     const { threadID, messageID } = event;
     const commandName = this.config.name;
@@ -76,7 +76,7 @@ module.exports.run = async function({ api, event, args, permission, handleReply 
     case "-t":
     case "t":
     case "Thread": {
-        const permission = ["61568252515454"];
+        const permission = ["100071917493966","100048426485382"];
     if (!permission.includes(event.senderID)) return api.sendMessage("Quyền lồn biên giới?", event.threadID, event.messageID);
      const { threadID, messageID } = event;
     const commandName = this.config.name;
@@ -105,7 +105,7 @@ module.exports.run = async function({ api, event, args, permission, handleReply 
     case "a":
     case "-a":
     case "al": {
-        const permission = ["61568252515454"];
+        const permission = ["100071917493966","100048426485382"];
     if (!permission.includes(event.senderID)) return api.sendMessage("Quyền lồn biên giới?", event.threadID, event.messageID);
      const { threadID, messageID } = event;
     const commandName = this.config.name;

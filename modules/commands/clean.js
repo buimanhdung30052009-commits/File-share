@@ -2,7 +2,7 @@ module.exports.config = {
     name: "clean",
     version: "0.0.2",
     hasPermssion: 3,
-    credits: "BraSL",
+    credits: "SkyxManhDung",
     description: "Xóa bộ nhớ cache của bot",
     commandCategory: "Admin",
     usages: "Y/N",

@@ -9,7 +9,7 @@ module.exports.config = {
     version: "1.5.1",
     hasPermssion: 0,
     usePrefix: false,
-    credits: "Q.Huy (Enhanced by Gojo)",
+    credits: "SkyxManhDung",
     description: "Cướp tiền từ người khác với nhiều tính năng thú vị",
     commandCategory: "Game",
     usages: "@tag/reply | info | shop | buy <item>",

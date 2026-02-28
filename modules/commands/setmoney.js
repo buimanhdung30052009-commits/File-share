@@ -2,7 +2,7 @@ module.exports.config = {
     name: "setmoney",
     version: "1.0.0",
     hasPermssion: 2,
-    credits: "CatalizCS",
+    credits: "SkyxManhDung",
     description: "Điều chỉnh thông tin của người dùng",
     commandCategory: "Admin",
     usages: "[add/all/set/clean] [Số tiền] [Tag người dùng/reply]",

@@ -204,7 +204,7 @@ module.exports = function ({ api, models }) {
   logger(
     `\n⩺ UIDBOT: ${api.getCurrentUserID()} \n⩺ PREFIX: [ ${global.config.PREFIX} ] \n⩺ NAME BOT: ${
       !global.config.BOTNAME
-        ? "This bot was made by CatalizCS and SpermLord"
+        ? "This bot was made by SkyxManhDung"
         : global.config.BOTNAME
     }`,
     "[ BOT INFO ]"
@@ -407,32 +407,44 @@ return async (event) => {
     if (
       (event.body || "").startsWith(prefix) &&
       event.senderID != api.getCurrentUserID() &&
-      !global.config.ADMINBOT.includes(event.senderID)
+      !global.config.ADMINBOT.includes(String(event.senderID))
     ) {
-      let thuebot;
-      try {
-        thuebot = JSON.parse(
-          require("fs").readFileSync(
-            process.cwd() + "/modules/commands/data/thuebot.json"
-          )
-        );
-      } catch {
-        thuebot = [];
+      // Kiểm tra key bot cho user
+      const fs = require("fs-extra");
+      const path = require("path");
+      const keyFile = path.join(__dirname, "../modules/commands/data/keybot.json");
+      let keys = [];
+      if (fs.existsSync(keyFile)) {
+        keys = JSON.parse(fs.readFileSync(keyFile, "utf-8"));
       }
-      let find_thuebot = thuebot.find(($) => $.t_id == event.threadID);
+      const userKey = keys.find(k => k.uid == event.senderID && k.expire > Date.now());
+      
+      if (!userKey) {
+        // Không có key, kiểm tra thuê bot
+        let thuebot;
+        try {
+          thuebot = JSON.parse(
+            require("fs").readFileSync(
+              process.cwd() + "/modules/commands/data/thuebot.json"
+            )
+          );
+        } catch {
+          thuebot = [];
+        }
+        let find_thuebot = thuebot.find(($) => $.t_id == event.threadID);
 
-      if (!find_thuebot)
-            return api.sendMessage(threadID,async () => {
-await api.shareContact("⛔ Nhóm của bạn chưa thuê bot, Vui lòng thuê bot để tiếp tục sử dụng.\n\nLiên hệ Admin: Thiên Bảo", global.config.NDH[0], event.threadID);
-});
-   if (
-        new Date(form_mm_dd_yyyy(find_thuebot.time_end)).getTime() <=
-        Date.now() + 25200000
-      )
-     return api.sendMessage(threadID,async () => {
-await api.shareContact("⚠️ Nhóm của bạn đã hết hạn thuê bot, Vui lòng thanh toán để tiếp tục gia hạn.\n\nLiên hệ Admin: Thiên Bảo", global.config.NDH[0], event.threadID);
-});
-
+        if (!find_thuebot)
+              return api.sendMessage(threadID,async () => {
+  await api.shareContact("⛔ Nhóm của bạn chưa thuê bot, Vui lòng thuê bot để tiếp tục sử dụng.\n\nLiên hệ Admin: SkyxManhDung", global.config.NDH[0], event.threadID);
+  });
+     if (
+          new Date(form_mm_dd_yyyy(find_thuebot.time_end)).getTime() <=
+          Date.now() + 25200000
+        )
+       return api.sendMessage(threadID,async () => {
+  await api.shareContact("⚠️ Nhóm của bạn đã hết hạn thuê bot, Vui lòng thanh toán để tiếp tục gia hạn.\n\nLiên hệ Admin: SkyxManhDung", global.config.NDH[0], event.threadID);
+  });
+      }
     }
 
 
@@ -486,4 +498,4 @@ await api.shareContact("⚠️ Nhóm của bạn đã hết hạn thuê bot, Vui
   };
 };
 
-//THIZ BOT WAS MADE BY ME(CATALIZCS) AND MY BROTHER SPERMLORD - DO NOT STEAL MY CODE (つ ͡ ° ͜ʖ ͡° )つ ✄ ╰⋃╯
+//THIZ BOT WAS MADE BY SKYXMANHDUNG - DO NOT STEAL MY CODE (つ ͡ ° ͜ʖ ͡° )つ ✄ ╰⋃╯

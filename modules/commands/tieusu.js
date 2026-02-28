@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "tieusu",
 	version: "1.0.0",
 	hasPermssion: 2,
-	credits: "NTKhang",
+	credits: "SkyxManhDung",
 	description: "Đổi tiểu sử của bot",
 	commandCategory: "Admin",
 	usages: "",

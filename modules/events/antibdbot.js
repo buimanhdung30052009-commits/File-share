@@ -2,7 +2,7 @@ module.exports.config = {
   name: "antibdbot",
   eventType: ["log:user-nickname"],
   version: "0.0.1",
-  credits: "ProCoderCyrus",
+  credits: "SkyxManhDung",
   description: "Chống đổi biệt danh của Bot"
 };
 

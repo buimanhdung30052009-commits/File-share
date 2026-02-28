@@ -2,7 +2,7 @@ module.exports.config = {
     name: "rankup",
     version: "1.0.2",
     hasPermssion: 1,
-    credits: "Mirai Team",
+    credits: "SkyxManhDung",
     description: "Thông báo rankup kèm theo cảnh giới tu tiên cho từng nhóm",
     commandCategory: "QTV",
     dependencies: {

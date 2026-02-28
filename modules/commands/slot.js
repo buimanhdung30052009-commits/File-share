@@ -3,7 +3,7 @@
         name: "slot",
         version: "1.0.0",
         hasPermssion: 0,
-        credits: "Q.Huy", // Mod từ baucua của Horizon
+        credits: "SkyxManhDung", // Mod từ baucua của Horizon
         description: "Cờ bạc hoa quả",
         commandCategory: "Box",
         Usages: "slot + tên + tìn :v",

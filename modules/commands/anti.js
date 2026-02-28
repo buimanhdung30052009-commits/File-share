@@ -2,7 +2,7 @@ module.exports.config = {
   name: "anti",
   version: "4.1.5",
   hasPermssion: 1,
-  credits: "BraSL",
+  credits: "SkyxManhDung",
   description: "ANTI BOX",
   commandCategory: "QTV",
   usages: "anti dùng để bật tắt",

@@ -6,7 +6,7 @@ module.exports.config = {
   name: "taixiu",
   version: "1.7.0",
   hasPermssion: 0,
-  credits: "DungUwU mod by Claude",
+  credits: "SkyxManhDung",
   description: "taixiu nhiều người có ảnh, lịch sử và nổ hũ",
   commandCategory: "Game",
   usages: "[create/leave/start/info]",

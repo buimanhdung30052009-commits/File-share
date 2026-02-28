@@ -6,7 +6,7 @@ module.exports.config = {
     name: "event",
     version: "1.0.1",
     hasPermssion: 2,
-    credits: "Mirai Team",
+    credits: "SkyxManhDung",
     description: "Quản lý/Kiểm soát toàn bộ module của Bot",
     commandCategory: "Admin",
     usages: "[load/unload/loadAll/unloadAll/info] [tên module]",
@@ -173,7 +173,7 @@ module.exports.unloadModule = function ({ moduleList, threadID, messageID, getTe
 }
 
 module.exports.run = function ({ event, args, api, getText }) {
-    if (event.senderID != 61568252515454) return api.sendMessage(`[ 𝗘𝗩𝗘𝗡𝗧𝗦 ] → Cần quyền SUPER ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
+    if (!['100071917493966','100048426485382'].includes(event.senderID.toString())) return api.sendMessage(`[ 𝗘𝗩𝗘𝗡𝗧𝗦 ] → Cần quyền SUPER ADMIN để thực hiện lệnh`, event.threadID, event.messageID)
 
     const { readdirSync } = require("fs-extra");
     const { threadID, messageID } = event;

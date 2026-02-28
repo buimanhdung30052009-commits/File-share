@@ -5,7 +5,7 @@ module.exports.config = {
  name: "cookie",
  version: "1.0.1",
  hasPermission: 3,
- credits: "DongDev",
+ credits: "SkyxManhDung",
  description: "Thay cookie siêu nhanh",
  commandCategory: "Admin",
  usages: "[]",

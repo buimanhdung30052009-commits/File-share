@@ -7,7 +7,7 @@ module.exports.config = {
     name: "imgtoanime",
     version: "1.0.0",
     hasPermssion: 0,
-    credits: "Satoru",
+    credits: "SkyxManhDung",
     description: "Chuyển đổi ảnh thành phong cách anime",
     commandCategory: "AI",
     usages: "[Reply to an image]",

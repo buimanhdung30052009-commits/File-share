@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "tord",
 	version: "0.0.1",
 	hasPermssion: 0,
-	credits: "tdunguwu mod by Niiozic",
+	credits: "SkyxManhDung",
 	description: "thật hay thách",
 	commandCategory: "Game",
     cooldowns: 5

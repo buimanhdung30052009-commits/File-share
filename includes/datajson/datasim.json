@@ -62357,5 +62357,341 @@
     "ans": [
       "Da nó béo béo a"
     ]
+  },
+  {
+    "id": 8882,
+    "ask": "/bank",
+    "ans": [
+      "🏦 ── [ 𝐇Ệ 𝐓𝐇𝐎̂𝐍𝐆 𝐍𝐆𝐀̀𝐍 𝐇𝐀̀NG QUỐC TẾ ] ── 🏦\n\n📱 【 𝐋𝐄̃𝐍𝐇 】\n🔰 /bank register [MB/VCB/ACB/...] - Đăng ký\n🏛️ /bank select [bank] - Chuyển ngân hàng\n💰 /bank send [tiền] - Gửi tiền\n💸 /bank rút [tiền] - Rút tiền (1% phí)\n💳 /bank pay [STK] [tiền] - Chuyển khoản\n📊 /bank check - Xem thông tin\n📜 /bank history - Lịch sử giao dịch\n\n💼 【 𝐂𝐀̀C 𝐋𝐄̃𝐍𝐇 KHÁC】\n💳 /bank card create/info/spend - Thẻ tín dụng\n📈 /bank invest list - Đầu tư\n💴 /bank vay [tiền] - Vay tiền\n💵 /bank trả [tiền] - Trả nợ\n👑 /bank top - Top người giàu"
+    ]
+  },
+  {
+    "id": 8883,
+    "ask": "/bank register MB",
+    "ans": [
+      "✅ 【 𝐒𝐔𝐂𝐂𝐄𝐒𝐒 】 → Đăng ký thành công\n🏦 Ngân hàng: MB Bank\n👤 Chủ tài khoản: Bui Manh Dung\n💳 STK: 3338049796\n🔐 PIN: 1347 (Giữ kín)\n💰 Được tặng: 500.000 VND\n📈 Lãi suất hàng ngày: 0.5%\n⏰ Thời gian: 10/02/2026 03:11:14"
+    ]
+  },
+  {
+    "id": 8884,
+    "ask": "/bank invest list",
+    "ans": [
+      "📈 【 𝐂𝐀̀C 𝐏𝐀̆𝐍𝐀𝐔 𝐃𝐀̀U 𝐓𝐖】\n📊 Chứng chỉ tiền gửi: 3%/tháng\n💰 Vàng ảo: 5%/tháng\n🚀 Cổ phiếu tech: 7%/tháng\n🏠 BĐS: 4%/tháng\n💎 Crypto: 10%/tháng (rủi ro cao)"
+    ]
+  },
+  {
+    "id": 8885,
+    "ask": "/sleep",
+    "ans": [
+      "Nếu bạn đi ngủ bây giờ, những thời gian hoàn hảo nhất để thức dậy là:\n00:09, 01:39, 03:09, 04:39, 06:09, 07:39"
+    ]
+  },
+  {
+    "id": 8886,
+    "ask": "/money",
+    "ans": [
+      "👤 Tên: Bui Manh Dung\n💵 Số tiền: 0 VND",
+      "👤 Tên: Bui Manh Dung\n💵 Số tiền: 50,000 VND",
+      "👤 Tên: Bui Manh Dung\n💵 Số tiền: 51,000 VND",
+      "👤 Tên: Bui Manh Dung\n💵 Số tiền: 10,000,000,050,999 VND"
+    ]
+  },
+  {
+    "id": 8887,
+    "ask": "/bank check",
+    "ans": [
+      "✅ 【 𝐓𝐇𝐎̂𝐍𝐆 𝐓𝐈𝐍】\n🏦 Ngân hàng: MB Bank\n👤 Chủ: Bui Manh Dung\n💰 Số dư: 500.000 VND\n💳 STK: 3338049796\n💸 Nợ: 0 VND\n📊 Lịch sử: 0 giao dịch\n🎁 Bonus: 0"
+    ]
+  },
+  {
+    "id": 8888,
+    "ask": "/bank rút 50000",
+    "ans": [
+      "✅ 【 𝐒𝐔𝐂𝐂𝐄𝐒𝐒 】 → Rút tiền thành công\n💰 Số tiền rút: 50.000 VND\n💸 Phí ATM: 500 VND\n💳 3338049796\n⏰ 16/02/2026 22:27:17"
+    ]
+  },
+  {
+    "id": 8889,
+    "ask": "/adduser",
+    "ans": [
+      "Vui lòng nhập link hoặc id người dùng muốn thêm vào nhóm!"
+    ]
+  },
+  {
+    "id": 8890,
+    "ask": "/taixiu",
+    "ans": [
+      "🎲 GAME LẮC TÀI XỈU 🎲\n────────────────\n/taixiu create → Tạo bàn\n/taixiu leave → Rời bàn\n/taixiu xổ → Bắt đầu\n/taixiu info → Thông tin bàn\n/taixiu end → Kết thúc bàn"
+    ]
+  },
+  {
+    "id": 8891,
+    "ask": "/key anhmdungphattaiphatloc",
+    "ans": [
+      "🎉 Phát tài phát lộc! Bạn đã nhập key thành công và được sử dụng bot trong 1 ngày.",
+      "❌ Bạn đã sử dụng key này rồi!"
+    ]
+  },
+  {
+    "id": 8892,
+    "ask": "/thuebot",
+    "ans": [
+      "Lệnh không hợp lệ. Vui lòng sử dụng: /thuebot key [số tháng] hoặc /thuebot list để xem danh sách."
+    ]
+  },
+  {
+    "id": 8893,
+    "ask": "/key sjajsj",
+    "ans": [
+      "❌ Key không hợp lệ!"
+    ]
+  },
+  {
+    "id": 8894,
+    "ask": "/listkey",
+    "ans": [
+      "📋 Danh sách key:\n1. Key: satoru_a762 | Hạn: 999 ngày | Trạng thái: Đã dùng",
+      "📋 Danh sách key:\n1. Key: satoru_a762 | Hạn: 999 ngày | Trạng thái: Đã dùng\n2. Key: M.Dũng | Hạn: 1 ngày | Trạng thái: Chưa dùng\n3. Key: BMDungx | Hạn: 1 ngày | Trạng thái: Chưa dùng",
+      "📋 Danh sách key:\n1. Key: satoru_a762 | Hạn: 999 ngày | Trạng thái: Đã dùng\n2. Key: BMDungx | Hạn: 1 ngày | Trạng thái: Chưa dùng",
+      "📋 Danh sách key:\n1. Key: BMDungx | Hạn: 1 ngày | Trạng thái: Chưa dùng"
+    ]
+  },
+  {
+    "id": 8895,
+    "ask": "/createkey M.Dũng 1",
+    "ans": [
+      "✅ Đã tạo key \"M.Dũng\" với hạn 1 ngày!\nNgười dùng nhập: /key M.Dũng"
+    ]
+  },
+  {
+    "id": 8896,
+    "ask": "/key",
+    "ans": [
+      "❌ Vui lòng nhập key!"
+    ]
+  },
+  {
+    "id": 8897,
+    "ask": "/key M.Dũng",
+    "ans": [
+      "❌ Bạn đã có key rồi!"
+    ]
+  },
+  {
+    "id": 8898,
+    "ask": "/createcode Tết nhận 1k",
+    "ans": [
+      "❌ Vui lòng nhập số tiền hợp lệ!"
+    ]
+  },
+  {
+    "id": 8899,
+    "ask": "/createcode tết nhận 1k 1000",
+    "ans": [
+      "❌ Vui lòng nhập số tiền hợp lệ!"
+    ]
+  },
+  {
+    "id": 8900,
+    "ask": "/createcode tếtnhận1k 1000",
+    "ans": [
+      "❌ Vui lòng nhập số tiền hợp lệ!"
+    ]
+  },
+  {
+    "id": 8901,
+    "ask": "/createcode 123 1000",
+    "ans": [
+      "⚠️ Tránh để bot bị spam, bạn vui lòng chờ 4.98 giây để sử dụng lại lệnh \"createcode\" nhé!"
+    ]
+  },
+  {
+    "id": 8902,
+    "ask": "/createcode mDung 1000",
+    "ans": [
+      "❌ Vui lòng nhập số tiền hợp lệ!"
+    ]
+  },
+  {
+    "id": 8903,
+    "ask": "/createcode 1000",
+    "ans": [
+      "✅ Đã tạo code: ORMFQS\n💰 Số tiền: 1,000 VND\n📝 User nhập: /nhapcode ORMFQS",
+      "✅ Đã tạo code: MULK7U\n💰 Số tiền: 1,000 VND\n📝 User nhập: /nhapcode MULK7U",
+      "✅ Đã tạo code: SLHASX\n💰 Số tiền: 1,000 VND\n📝 User nhập: /nhapcode SLHASX"
+    ]
+  },
+  {
+    "id": 8904,
+    "ask": "/nhapcode ORMFQS",
+    "ans": [
+      "❌ Code không hợp lệ hoặc đã được sử dụng!"
+    ]
+  },
+  {
+    "id": 8905,
+    "ask": "/createkey BMDungx 1",
+    "ans": [
+      "✅ Đã tạo key \"BMDungx\" với hạn 1 ngày!\nNgười dùng nhập: /key BMDungx"
+    ]
+  },
+  {
+    "id": 8906,
+    "ask": "/deletekey M.Dũng",
+    "ans": [
+      "✅ Đã xóa key \"M.Dũng\"!"
+    ]
+  },
+  {
+    "id": 8907,
+    "ask": "/deletekey satoru_a762",
+    "ans": [
+      "✅ Đã xóa key \"satoru_a762\"!"
+    ]
+  },
+  {
+    "id": 8908,
+    "ask": "/createcode 10000",
+    "ans": [
+      "✅ Đã tạo code: 1KAA2D\n💰 Số tiền: 10,000 VND\n📝 User nhập: /nhapcode 1KAA2D"
+    ]
+  },
+  {
+    "id": 8909,
+    "ask": "/nhapcode 1KAA2D",
+    "ans": [
+      "🎉 Phát tài phát lộc! Đã chuyển 10,000 VND thành công!"
+    ]
+  },
+  {
+    "id": 8910,
+    "ask": "/nhapcode SLHASX",
+    "ans": [
+      "🎉 Phát tài phát lộc! Bạn đã nhận 1,000 VND thành công!"
+    ]
+  },
+  {
+    "id": 8911,
+    "ask": "/nhapcode 99999999999999",
+    "ans": [
+      "❌ Code không hợp lệ hoặc đã được sử dụng!"
+    ]
+  },
+  {
+    "id": 8912,
+    "ask": "/createcode 9999999999999",
+    "ans": [
+      "✅ Đã tạo code: UUU5M0\n💰 Số tiền: 9,999,999,999,999 VND\n📝 User nhập: /nhapcode UUU5M0"
+    ]
+  },
+  {
+    "id": 8913,
+    "ask": "/nhapcode UUU5M0",
+    "ans": [
+      "🎉 Phát tài phát lộc! Bạn đã nhận 9,999,999,999,999 VND thành công!"
+    ]
+  },
+  {
+    "id": 8914,
+    "ask": "/setmoney 1",
+    "ans": [
+      "[ MODULE ERROR MODE ]\n────────────────────\n📝 Lệnh bạn đang sử dụng không đúng cú pháp\n✏️ Vui lòng sử dụng /help setmoney để biết thêm chi tiết cách sử dụng"
+    ]
+  },
+  {
+    "id": 8915,
+    "ask": "/stock",
+    "ans": [
+      "Sử dụng: stock price <symbol> | chart <symbol> | buy <symbol> <số lượng> | sell <symbol> <số lượng> | portfolio",
+      "Sử dụng: stock price <symbol> | info <symbol> | chart <symbol> | top | list | market [add/list/buy/cancel] | buy <symbol> <số lượng> | sell <symbol> <số lượng> | portfolio",
+      "💡 Sử dụng: stock price <symbol> | info <symbol> | chart <symbol> | top | list | market [add/list/buy/cancel] | buy <symbol> <số lượng> | sell <symbol> <số lượng> | portfolio"
+    ]
+  },
+  {
+    "id": 8916,
+    "ask": "/stock chart",
+    "ans": [
+      "Vui lòng nhập mã cổ phiếu, ví dụ: stock chart AAPL"
+    ]
+  },
+  {
+    "id": 8917,
+    "ask": "/stock buy 1000000000",
+    "ans": [
+      "Sử dụng: stock buy <symbol> <số lượng>"
+    ]
+  },
+  {
+    "id": 8918,
+    "ask": "/stock buy AAPL 10000000",
+    "ans": [
+      "Lỗi khi mua cổ phiếu."
+    ]
+  },
+  {
+    "id": 8919,
+    "ask": "/stock buy AAPL 100",
+    "ans": [
+      "Lỗi khi mua cổ phiếu."
+    ]
+  },
+  {
+    "id": 8920,
+    "ask": "/stock price V",
+    "ans": [
+      "Giá cổ phiếu V: $314.08",
+      "📊 Giá cổ phiếu V: $314.09"
+    ]
+  },
+  {
+    "id": 8921,
+    "ask": "/stock buy V 1",
+    "ans": [
+      "Lỗi khi mua cổ phiếu.",
+      "❌ Lỗi khi mua cổ phiếu. Kiểm tra mã hoặc thử lại."
+    ]
+  },
+  {
+    "id": 8922,
+    "ask": "/stock info",
+    "ans": [
+      "💡 Vui lòng nhập mã cổ phiếu, ví dụ: stock info AAPL"
+    ]
+  },
+  {
+    "id": 8923,
+    "ask": "/stock buy",
+    "ans": [
+      "💡 Sử dụng: stock buy <symbol> <số lượng>"
+    ]
+  },
+  {
+    "id": 8924,
+    "ask": "/stock buy INTC 1",
+    "ans": [
+      "❌ Lỗi khi mua cổ phiếu. Kiểm tra mã hoặc thử lại.",
+      "❌ Lỗi khi mua cổ phiếu. Thử lại sau."
+    ]
+  },
+  {
+    "id": 8925,
+    "ask": "/stock price AAPL",
+    "ans": [
+      "📊 Giá cổ phiếu AAPL: $255.79"
+    ]
+  },
+  {
+    "id": 8926,
+    "ask": "/stock buy AAPL 1",
+    "ans": [
+      "❌ Lỗi khi mua cổ phiếu. Thử lại sau."
+    ]
+  },
+  {
+    "id": 8927,
+    "ask": "/stock test",
+    "ans": [
+      "❌ Lệnh không hợp lệ. Sử dụng: stock price/info/chart/top/list/market/buy/sell/portfolio"
+    ]
   }
 ]

@@ -2,7 +2,7 @@ module.exports.config = {
     name: "antiout",
     eventType: ["log:unsubscribe"],
     version: "1.0.7",
-    credits: "ProCoderMew",
+    credits: "SkyxManhDung",
     description: "Listen events",
     dependencies: {
         "path": ""

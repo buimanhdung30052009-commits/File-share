@@ -19,15 +19,16 @@
     "EMAIL": "",
     "PASSWORD": "",
     "OTPKEY": "",
-    "BOTNAME": "BLACK_GOKU",
-    "FACEBOOK_ADMIN": "https://www.facebook.com/culo2006",
+    "BOTNAME": "VietNam Meta",
+    "FACEBOOK_ADMIN": "https://m.facebook.com/profile.php?id=100071917493966",
     "PREFIX": "/",
     "ADMINBOT": [
-        "100039649635511",
-        "100068009795358"
+        "100071917493966",
+        "100048426485382"
     ],
     "NDH": [
-        "100039649635511"
+        "100071917493966",
+        "100048426485382"
     ],
     "DATABASE": {
         "sqlite": {
@@ -45,7 +46,7 @@
         "listenEvents": true,
         "pauseLog": true,
         "logLevel": "silent",
-        "selfListen": false,
+        "selfListen": true,
         "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:87.0) Gecko/20100101 Firefox/87.0"
     },
     "version": "1.2.15",
@@ -96,5 +97,16 @@
     },
     "log": {
         "enable": true
+    },
+    "nonkydieu": {
+        "rewardMoney": 100000,
+        "absoluteWinMoney": 200000
+    }
+    ,
+    "stockSimulator": {
+        "volatility": 0.05,
+        "intervalMs": 60000,
+        "alertThresholdPct": 10,
+        "alertAdminThread": null
     }
 }

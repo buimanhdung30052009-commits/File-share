@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "reload",
 	version: "1.0.0",
 	hasPermssion: 2,
-	credits: "D-Jukie",
+	credits: "SkyxManhDung",
 	description: "tải lại dữ liệu file config",
 	commandCategory: "Admin",
 	usages: "[]",

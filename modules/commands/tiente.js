@@ -4,7 +4,7 @@ module.exports.config = {
   name: "tiente",
   version: "1.0.0",
   hasPermssion: 0,
-  credits: "Q.Huy",
+  credits: "SkyxManhDung",
   description: "Chuyển đổi tiền tệ bằng API trực tuyến",
   usePrefix: true,
   commandCategory: "Tiện ích",

@@ -2,7 +2,7 @@ module.exports.config = {
     name: "listban",
     version: "1.0.0",
     hasPermssion: 2,
-    credits: "ManhG",
+    credits: "SkyxManhDung",
     description: "Xem danh sách ban của nhóm hoặc của người dùng",
     commandCategory: "Admin",
     usages: "[thread/user]",

@@ -7,7 +7,7 @@ module.exports.config = {
     name: "scl",
     version: "1.0.2",
     hasPermssion: 0,
-    credits: "Satoru",
+    credits: "SkyxManhDung",
     description: "Tìm kiếm và tải nhạc từ SoundCloud",
     commandCategory: "Nhạc",
     usages: "[tên bài hát]",

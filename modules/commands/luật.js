@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "luật",
 	version: "1.0.1",
 	hasPermssion: 1,
-	credits: "CatalizCS",
+	credits: "SkyxManhDung",
 	description: "Tùy biến luật cho từng group",
 	commandCategory: "QTV",
 	usages: "[add/remove/all] [content/ID]",

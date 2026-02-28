@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "avt",
 	version: "1.0.0",
 	hasPermssion: 0,
-	credits: "DuyVuong",
+	credits: "SkyxManhDung",
 	description: "lấy avt người dùng bằng id",
 	commandCategory: "Tiện ích",
 	cooldowns: 0

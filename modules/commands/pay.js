@@ -2,7 +2,7 @@ module.exports.config = {
     name: "pay",
     version: "1.4.0",
     hasPermssion: 0,
-    credits: "Mirai Team",
+    credits: "SkyxManhDung",
     description: "Chuyển tiền của bản thân cho ai đó",
     commandCategory: "Money",
     usages: "pay @tag [số tiền/1k/1m/1b] hoặc reply [số tiền/1k/1m/1b]",

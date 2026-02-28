@@ -2,7 +2,7 @@ module.exports.config = {
     name: "autotrans",
     version: "1.0.2",
     hasPermssion: 0,
-    credits: "NGH",
+    credits: "SkyxManhDung",
     description: "Tự động dịch giữa các ngôn ngữ: tiếng Việt, tiếng Anh và tiếng Nhật",
     commandCategory: "Tiện ích",
     usages: "",

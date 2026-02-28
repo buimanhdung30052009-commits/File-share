@@ -2,7 +2,7 @@ this.config = {
   name: "run",
   version: "1.0.3",
   role: 1,
-  credits: "Quất - Modified",
+  credits: "SkyxManhDung",
   description: "running shell with auto-send",
   commandCategory: "Admin",
   usages: "[Script]",

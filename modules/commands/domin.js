@@ -2,7 +2,7 @@ module.exports.config = {
   name: "domin", // minesweeper
   version: "1.0.0",
   hasPermssion: 0,
-  credits: "",
+  credits: "SkyxManhDung",
   description: "Dò mìn",
   commandCategory: "Game",
   usages: "",

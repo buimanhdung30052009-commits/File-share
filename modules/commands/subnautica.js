@@ -4,7 +4,7 @@ module.exports.config = {
     name: "cauca",
     version: "2.0.0",
     hasPermssion: 0,
-    credits: "Dàn code của D-Jukie, đàn cá của Heo Rừng UwU",
+    credits: "SkyxManhDung",
     description: "Game subnautica câu cá!",
     commandCategory: "Game",
     usages: "help",

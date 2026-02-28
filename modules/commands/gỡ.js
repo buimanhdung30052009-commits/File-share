@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "gỡ",
 	version: "1.0.1",
 	hasPermssion: 1,
-	credits: "Mirai Team",
+	credits: "SkyxManhDung",
 	description: "Gỡ tin nhắn của bot",
 	commandCategory: "QTV",
 	usages: "unsend",

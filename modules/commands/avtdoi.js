@@ -2,7 +2,7 @@ module.exports.config = {
   name: "avtdoi",
   version: "1.0.0", 
   hasPermssion: 0,
-  credits: "Trankhuong",
+  credits: "SkyxManhDung",
   description: "Ảnh cặp đôi!",
   commandCategory: "Box", 
   usages: "@tag", 

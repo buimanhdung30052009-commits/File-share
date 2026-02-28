@@ -4,7 +4,7 @@ module.exports.config = {
   name: "hunt",
   version: "2.4.0",
   hasPermssion: 0,
-  credits: "Gojo Satoru",
+  credits: "SkyxManhDung",
   description: "Săn thú và quản lý kho đồ",
   commandCategory: "Game",
   usages: "[shop/use/sell/kho]",

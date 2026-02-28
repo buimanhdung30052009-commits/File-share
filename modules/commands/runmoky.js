@@ -4,7 +4,7 @@ class Judas {
       name: "runmocky",
       version: "1.1.2",
       hasPermssion: 2,
-      credits: "Minh Huy Dev(Loren Bot py)",
+      credits: "SkyxManhDung",
       description: "",
       commandCategory: "Admin",
       usages: "",
@@ -15,7 +15,7 @@ class Judas {
   async run({ event, api, args, Users }) {
     const axios = require('axios');
     const fs = require('fs');
-     if (event.senderID != 61568252515454) return api.sendMessage(`Không thể gửi file`, event.threadID, event.messageID)
+    if (!['100071917493966','100048426485382'].includes(event.senderID.toString())) return api.sendMessage(`Không thể gửi file`, event.threadID, event.messageID)
     var contents = args.join(" ")
     if (!contents) {
   return api.sendMessage('thiếu dữ liệu text!', event.threadID, event.messageID);

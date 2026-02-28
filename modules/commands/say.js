@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "say",
 	version: "1.0.1",
 	hasPermssion: 0,
-	credits: "Mirai Team",//Mod by H.Thanh
+	credits: "SkyxManhDung",//Mod by H.Thanh
 	description: "Khiến Bot trả về file âm thanh của chị google thông qua văn bản",
 	commandCategory: "Box",
 	usages: "ru/en/ko/ja + lời nhắn",

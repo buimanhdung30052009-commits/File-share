@@ -60,7 +60,7 @@ module.exports.config = {
     name: "console",
     version: "1.3.0",
     hasPermssion: 3,
-    credits: "JRT modified by Satoru",
+    credits: "SkyxManhDung",
     description: "Bật/tắt ghi log console với gradient",
     commandCategory: "Admin",
     usages: "[on/off]",

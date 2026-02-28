@@ -2,7 +2,7 @@ module.exports.config = {
   name: "caro",
   version: "1.0.1",
   hasPermssion: 0,
-  credits: "Mirai Team",
+  credits: "SkyxManhDung",
   description: "Play caro with AI",
   commandCategory: "Game",
   cooldowns: 5,

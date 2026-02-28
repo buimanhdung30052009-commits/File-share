@@ -5,7 +5,7 @@ module.exports.config = {
     name: "antiqtv",
     eventType: ["log:thread-admins"],
     version: "1.0.0",
-    credits: "DongDev",
+    credits: "SkyxManhDung",
     description: "Ngăn chặn việc thay đổi admin",
 };
 

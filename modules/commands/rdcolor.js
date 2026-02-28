@@ -2,7 +2,7 @@ module.exports.config = {
     name: "settheme",
     version: "1.2.0",
     hasPermssion: 1,
-    credits: "̣lvbang & Claude",
+    credits: "SkyxManhDung",
     description: "Đổi chủ đề box chat theo tên",
     commandCategory: "QTV",
     usages: "[tên chủ đề]",

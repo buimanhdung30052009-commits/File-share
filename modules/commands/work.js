@@ -6,7 +6,7 @@ module.exports.config = {
     name: "work",
     version: "1.0.2",
     hasPermssion: 0,
-    credits: "⚡D-Jukie", 
+    credits: "SkyxManhDung", 
     description: "Làm việc để có tiền, có làm thì mới có ăn",
     commandCategory: "Money",
     cooldowns: 5,

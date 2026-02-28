@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "tid",
   version: "1.0.0", 
 	hasPermssion: 1,
-	credits: "NTKhang",
+	credits: "SkyxManhDung",
 	description: "Lấy id box", 
 	commandCategory: "QTV",
 	usages: "",

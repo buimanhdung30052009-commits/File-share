@@ -6,7 +6,7 @@ module.exports.config = {
   name: "flux",
   version: "2.0",
   hasPermssion: 0,
-  credits: "Satoru",
+  credits: "SkyxManhDung",
   description: "Tạo hình ảnh từ AI",
   commandCategory: "AI",
   usages: "[prompt] | [chiều rộng] | [chiều cao] | [seed] | [model]",

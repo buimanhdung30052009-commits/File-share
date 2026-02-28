@@ -2,7 +2,7 @@ module.exports.config = {
     name: "kick",
     version: "1.0.0",
     hasPermssion: 1,
-    credits: "Mirai",
+    credits: "SkyxManhDung",
     description: "Xoá người bạn cần xoá khỏi nhóm bằng cách tag hoặc reply",
     commandCategory: "QTV",
     usages: "[tag/reply/all]",

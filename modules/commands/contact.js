@@ -2,7 +2,7 @@ this.config = {
   name: "contact",
   version: "1.0.0",
   hasPermssion: 0,
-  credits: "DongDev",
+  credits: "SkyxManhDung",
   description: "Contact thành viên trong nhóm",
   commandCategory: "Tiện ích",
   usages: "",

@@ -2,7 +2,7 @@ module.exports.config = {
   name: "autobanthread",
   version: "1.0.0",
   hasPermssion: 3,
-  credits: "NTKhang",
+  credits: "SkyxManhDung",
   description: "tự động cấm nhóm dùng bot nếu spam bot 10 lần/phút",
   commandCategory: "Admin",
   usages: "",

@@ -2,7 +2,7 @@ module.exports.config = {
     name: "setcmd",
     version: "1.0.0",
     hasPermssion: 3,
-    credits: "Satoru",
+    credits: "SkyxManhDung",
     description: "Thiết lập tên lệnh tùy chỉnh cho nhóm",
     commandCategory: "Admin",
     usages: "[add/remove/list] [tên lệnh gốc] [tên lệnh mới]",

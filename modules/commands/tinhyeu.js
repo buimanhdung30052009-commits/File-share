@@ -2,7 +2,7 @@ module.exports.config = {
     name: "totinh",
     version: "1.0.0",
     hasPermssion: 1,
-    credits: "Mod Syn Credit(lụm)",
+    credits: "SkyxManhDung",
     description: "Tỏ tình theo cách đáng iu :3 <3",
     commandCategory: "Box",
     usages: "totinh @mention",

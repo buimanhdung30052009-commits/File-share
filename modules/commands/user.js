@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "user",
 	version: "1.0.5",
 	hasPermssion: 2,
-	credits: "Mirai Team",
+	credits: "SkyxManhDung",
 	description: "Cấm hoặc gỡ cấm người dùng",
 	commandCategory: "Admin",
 	usages: "[unban/ban/search] [ID or text]",

@@ -2,7 +2,7 @@ module.exports.config = {
     name: "prefix",	
     version: "4.0.0", 
     hasPermssion: 0,
-    credits: "Vtuan",
+    credits: "SkyxManhDung",
     description: "sos", 
     commandCategory: "Box",
     usages: "",

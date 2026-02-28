@@ -2,7 +2,7 @@ module.exports.config = {
     name: "setqtv",
     version: "1.0.0",
     hasPermssion: 3,
-    credits: "ErikaOwO",
+    credits: "SkyxManhDung",
     description: "con cac",
     commandCategory: "Admin",
     usages: "[test]",

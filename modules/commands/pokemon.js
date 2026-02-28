@@ -2,7 +2,7 @@ module.exports.config = {
     name: "pokemon",
     version: "1.0.4",
     hasPermssion: 0,
-    credits: "D-Jukie",//được mod lại chữ bởi ACERRRS ANGELERS
+    credits: "SkyxManhDung",//được mod lại chữ bởi ACERRRS ANGELERS
     description: "Nuôi pokemon, chiến đấu tăng lực chiến!",
     commandCategory: "Game",
     usages: "[]",

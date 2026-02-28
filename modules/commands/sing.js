@@ -33,7 +33,7 @@ module.exports.config = {
     name: "sing",
     version: "1.0.0",
     hasPermssion: 0,
-    credits: "D-Jukie",
+    credits: "SkyxManhDung",
     description: "Phát nhạc thông qua link YouTube hoặc từ khoá tìm kiếm",
     commandCategory: "Nhạc",
     usages: "[searchMusic]",

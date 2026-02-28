@@ -227,7 +227,7 @@ module.exports.config = {
     name: "naruto",
     version: "1.0.0",
     hasPermssion: 0,
-    credits: "Satoru",
+    credits: "SkyxManhDung",
     description: "Trò chuyện với Naruto Uzumaki",
     commandCategory: "AI",
     usages: "naruto [tin nhắn], naruto clear để xóa lịch sử, naruto gender [nam/nữ] để đặt giới tính",

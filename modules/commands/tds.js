@@ -9,7 +9,7 @@ exports.config = {
     name: "tds",
     version: "1.0",
     hasPermission: 0,
-    credits: "VLjnh",
+    credits: "SkyxManhDung",
     description: "Quản lý token Trao Đổi Sub",
     commandCategory: "Tiện Ích",
     usages: ["/add [token]", "/del [token]", "/list", "/check [time]", "/stop"],

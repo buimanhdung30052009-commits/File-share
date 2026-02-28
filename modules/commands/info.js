@@ -115,7 +115,7 @@ module.exports.config = {
   usePrefix: true,
   version: "2.0.0",
   hasPermssion: 0,
-  credits: "Tiến",
+  credits: "SkyxManhDung",
   description: "Lấy thông tin người dùng Facebook",
   commandCategory: "Tiện ích",
   usages: "[uid/link/@tag]",

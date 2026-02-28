@@ -3,7 +3,7 @@ module.exports.config = {
 	name: "12congiap",
     version: "1.1.8",
 	hasPermssion: 0,
-	credits: "BLACK", 
+	credits: "SkyxManhDung", 
 	description: "Thông tin 12 con giáp",
 	commandCategory: "Tiện ích",
 	usages: "12 con giáp",

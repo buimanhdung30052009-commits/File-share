@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "tinder",
 	version: "1.0.0",
 	hasPermssion: 0,
-	credits: "NTKhang",
+	credits: "SkyxManhDung",
 	description: "quét người dùng",
 	commandCategory: "Game",
 	usages: "/tinder trai/gái or all",

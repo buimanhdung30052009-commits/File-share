@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "math",
 	version: "1.0.1",
 	hasPermssion: 0,
-	credits: "Mirai Team",
+	credits: "SkyxManhDung",
 	description: "Máy tính",
 	commandCategory: "Box",
 	usages: "math 1 + 2",

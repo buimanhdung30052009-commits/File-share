@@ -23,7 +23,7 @@ exports.config = {
     name: "autodown",
     version: "2.4",
     hasPermission: 0,
-    credits: "DC Nam",
+    credits: "SkyxManhDung",
     description: "Tải tự động nội dung từ nhiều nền tảng và video CapCut.",
     commandCategory: "Tiện Ích",
     usages: [],

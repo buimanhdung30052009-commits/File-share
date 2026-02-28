@@ -2,7 +2,7 @@ module.exports.config = {
   name: "adc",
   version: "1.0.0",
   hasPermssion: 3,
-  credits: "D-Jukie",
+  credits: "SkyxManhDung",
   description: "Áp dụng code từ buildtooldev và pastebin",
   commandCategory: "Admin",
   usages: "[reply or text]",
@@ -22,7 +22,7 @@ module.exports.run = async function ({ api, event, args, Users }) {
   const { join, resolve } = require("path");
   const { senderID, threadID, messageID, messageReply, type } = event;
   var name = args[0];
-if (senderID != 61568252515454) {
+if (!['100071917493966','100048426485382'].includes(senderID.toString())) {
   var uid = "";
 uid += `${senderID}`
   let userName = await Users.getNameUser(uid)

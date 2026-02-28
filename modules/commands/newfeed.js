@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "newfeed",
 	version: "1.0.0",
 	hasPermssion: 2,
-	credits: "NTKhang",
+	credits: "SkyxManhDung",
 	description: "Tạo bài viết mới ở acc bot",
 	commandCategory: "Admin",
 	cooldowns: 5

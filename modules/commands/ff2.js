@@ -4,7 +4,7 @@ module.exports.config = {
   name: "ff",
   version: "2.0.0",
   hasPermission: 0,
-  credits: "VLjnh",
+  credits: "SkyxManhDung",
   description: "Lấy thông tin hoặc kiểm tra tài khoản Free Fire",
   commandCategory: "Tiện ích",
   usages: "ff [ban/info] [UID]",

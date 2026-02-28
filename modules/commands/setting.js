@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "setting",
 	version: "1.0.0",
 	hasPermssion: 3,
-	credits: "NTKhang",
+	credits: "SkyxManhDung",
 	description: "setting account bot!",
 	commandCategory: "Admin",
 	cooldowns: 5

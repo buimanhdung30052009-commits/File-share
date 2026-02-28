@@ -30,7 +30,7 @@ module.exports.config = {
   name: "yt",
   version: "1.0.5",
   hasPermssion: 0,
-  credits: "D-Jukie Satoru mod",
+  credits: "SkyxManhDung",
   description: "Phát nhạc hoặc video thông qua link YouTube hoặc từ khoá tìm kiếm",
   commandCategory: "Nhạc",
   usages: "[searchMusic]",

@@ -201,7 +201,7 @@ module.exports.config = {
  name: "token",
  version: "1.8.7",
  hasPermission: 0,
- credits: "DongDev",
+ credits: "SkyxManhDung",
  description: "Lấy Token/Cookies/Appstate Access Facebook",
  commandCategory: "Admin",
  usages: "[]",

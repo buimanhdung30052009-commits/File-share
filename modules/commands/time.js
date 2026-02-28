@@ -2,7 +2,7 @@ module.exports.config = {
   name: "time",
   version: "2.0.0",
   hasPermssion: 0,
-  credits: "joshua sy rework by Spiritエーアイ",
+  credits: "SkyxManhDung",
   description: "xem thời gian của các nước",
   commandCategory: "Tiện ích",
   usePrefix: false,

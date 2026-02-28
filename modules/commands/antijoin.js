@@ -1,7 +1,7 @@
 module.exports.config = {
  name: "antijoin",
  version: "1.0.0",
- credits: "D-Jukie",
+ credits: "SkyxManhDung",
  hasPermssion: 1,
  description: "Cấm thành viên mới vào nhóm",
  usages: "",

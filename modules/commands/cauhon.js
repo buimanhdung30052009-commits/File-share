@@ -7,7 +7,7 @@ module.exports.config = {
   name: "ghepdoi",
   version: "1.5.0",
   hasPermssion: 0,
-  credits: "Satoru",
+  credits: "SkyxManhDung",
   description: "Ghép đôi, cầu hôn và quản lý thông tin cặp đôi",
   commandCategory: "Tình yêu",
   usages: "[info/lyhon]",

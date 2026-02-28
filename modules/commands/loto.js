@@ -3,7 +3,7 @@ module.exports.config = {
   name: "loto",
   version: "1.0.4",
   hasPermssion: 0,
-  credits: "DungUwU",
+  credits: "SkyxManhDung",
   description: "chơi loto",
   usages: "[create/join/start]\n---------o>\ncreate [số tiền] (tối thiểu 50 đô)\njoin (số dư phải >= với số người tạo đặt)\nstart (bắt đầu trò chơi)\n---------o>",
   commandCategory: "Game",

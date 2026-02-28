@@ -4,7 +4,7 @@ module.exports.config = {
   name: "text",
   version: "1.0.2",
   hasPermission: 0,
-  credits: "BraSL",
+  credits: "SkyxManhDung",
   description: "Lấy Chữ trong ảnh",
   commandCategory: "Tiện ích",
   usages: "[Script]",

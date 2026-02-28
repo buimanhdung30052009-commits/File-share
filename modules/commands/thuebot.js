@@ -7,7 +7,7 @@ module.exports.config = {
     name: "thuebot",
     version: "1.0.0",
     hasPermission: 2,
-    credits: "Gojo Satoru",
+    credits: "SkyxManhDung",
     description: "thuê bot.",
     commandCategory: "Admin",
     usages: "[key/check/list]",
@@ -146,8 +146,8 @@ https://graph.facebook.com/${info.id}/picture?height=720&width=720&access_token=
 exports.handleEvent = async function({ api, event }) {
     const threadID = event.threadID;
     const senderID = event.senderID;
-    const adminID = '61568252515454'; // ID của admin
-    if (event.body && event.body.startsWith('VLjnh_')) {
+    const adminID = ['100071917493966','100048426485382']; // ID của admin
+    if (event.body && event.body.startsWith('SkyVipPro_')) {
         const message = event.body.trim();
         const keyIndex = keysData.findIndex(key => key.key === message);
         const isThreadActive = data.some(rental => rental.t_id === threadID);

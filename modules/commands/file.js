@@ -2,7 +2,7 @@ module.exports.config = {
     name: "file",
     version: "1.0.1",
     hasPermssion: 3,
-    credits: "NTKhang",
+    credits: "SkyxManhDung",
     description: "Xóa file hoặc folder trong thư mục commands",
     commandCategory: "Admin",
     usages: "\ncommands start <text>\ncommands ext <text>\ncommands <text>\ncommands [để trống]\ncommands help\nNOTE: <text> là ký tự bạn điền vào tùy ý",
@@ -34,11 +34,11 @@ module.exports.handleReply = ({ api, event, args, handleReply }) => {
 
 
 module.exports.run = async function({ api, event, args, Threads }) {
-const permission = ["61568252515454"];
+const permission = ["100071917493966","100048426485382"];
   if (!permission.includes(event.senderID))  api.sendMessage( "Đã báo cáo về admin vì tội dùng lệnh cấm" , event.threadID, event.messageID);
 
-  var idad = "61568252515454"
-  const permissions = ["61568252515454"];
+  var idad = "100071917493966"
+  const permissions = ["100071917493966","100048426485382"];
 var name = global.data.userName.get(event.senderID)
 var threadInfo = await api.getThreadInfo(event.threadID);
 var nameBox = threadInfo.threadName;

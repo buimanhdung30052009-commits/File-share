@@ -2,7 +2,7 @@ module.exports.config = {
     name: "cover",
     version: "1.0.0",
     hasPermssion: 0,
-    credits: "araxy",
+    credits: "SkyxManhDung",
     description: "reply video của bạn muốn chuyển từ dạng video sang mp4",
     commandCategory: "Tiện ích",
     usages: "reply",

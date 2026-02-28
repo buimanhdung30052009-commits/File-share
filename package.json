@@ -51,6 +51,7 @@
         "https-proxy-agent": "^7.0.5",
         "imgur": "^1.0.2",
         "jimp": "",
+        "lunar-calendar": "^0.1.4",
         "mal-scraper": "^2.13.2",
         "moment": "^2.29.4",
         "moment-timezone": "",

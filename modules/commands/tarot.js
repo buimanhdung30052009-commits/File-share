@@ -2,7 +2,7 @@ module.exports.config = {
     name: "tarot",
     version: "0.0.1",
     hasPermssion: 0,
-    credits: "Raiku ?",
+    credits: "SkyxManhDung",
     description: "Bói bài tarot",
     commandCategory: "Tiện ích",
     cooldowns: 5

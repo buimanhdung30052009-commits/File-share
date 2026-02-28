@@ -4,7 +4,7 @@ module.exports.config = {
 	name: "loibaihat",
 	version: "1.0.0",
 	hasPermssion: 0,
-	credits: "Gojo",
+	credits: "SkyxManhDung",
 	description: "Lấy lời bài hát",
 	commandCategory: "Nhạc",
 	usages: "loibaihat + tên bài hát",

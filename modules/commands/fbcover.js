@@ -2,7 +2,7 @@ module.exports.config = {
     name: "fbcover",
     version: "1.3.0",
     hasPermssion: 0,
-    credits: "lol",
+    credits: "SkyxManhDung",
     description: "Tạo ảnh bìa Facebook tùy chỉnh với xử lý ảnh trong reply",
     commandCategory: "Ảnh",
     usages: "fbcover",

@@ -1,7 +1,7 @@
 module.exports.config = {
     name: "top",
     version: "1.6.0",
-    credits: "DC-Nam & Updated by Gojo Satoru",
+    credits: "SkyxManhDung",
     hasPermssion: 0,
     description: "Xem top money, level (kết hợp cultivation)... ở trong box hoặc server",
     usages: "[boxmoney|boxlevel|svmoney|svlevel] + độ dài list(ko có mặc định là 10)",

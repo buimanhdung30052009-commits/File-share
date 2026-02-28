@@ -8,7 +8,7 @@ module.exports.config = {
   name: "api",
   version: "1.0.0",
   hasPermssion: 3,
-  credits: "Vtuan",
+  credits: "SkyxManhDung",
   description: "no",
   commandCategory: "Admin",
   usages: "[]",

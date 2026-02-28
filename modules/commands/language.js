@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "language",
 	version: "1.0.0",
 	hasPermssion: 2,
-	credits: "manhIT",
+	credits: "SkyxManhDung",
 	description: "Đổi ngôn ngữ Bot",
 	commandCategory: "Admin",
 	usages: "[vi] [en]",

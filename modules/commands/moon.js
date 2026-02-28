@@ -20,7 +20,7 @@ module.exports.config = {
   name: "moon",
   version: "1.0.0",
   hasPermssion: 0,
-  credits: "NTKhang",
+  credits: "SkyxManhDung",
   description: "Xem ảnh trăng vào sinh nhật của bạn",
   commandCategory: "Box",
   usages: "DD/MM/YYYY",

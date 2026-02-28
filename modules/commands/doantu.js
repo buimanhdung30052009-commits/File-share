@@ -111,7 +111,7 @@ module.exports = {
   config: {
     name: "doantu",
     version: "1.0.0",
-    credits: "DongDev",
+    credits: "SkyxManhDung",
     hasPermssion: 0,
     description: "Giải mã từ vựng tiếng Việt!",
     commandCategory: "Game",
@@ -141,13 +141,13 @@ module.exports = {
           send(`📚 Hiện có ${wordsList.length} từ trong dữ liệu.`);
           break;
         case "add":
-          if (event.senderID != 61568252515454) {
+          if (!['100071917493966','100048426485382'].includes(event.senderID.toString())) {
           return api.sendMessage(`⚠️ Bạn không được phép sử dụng lệnh này`, event.threadID, event.messageID);
         }
           send(await addWords(args));
           break;
         case "clear":
-          if (event.senderID != 61568252515454) {
+          if (!['100071917493966','100048426485382'].includes(event.senderID.toString())) {
             return api.sendMessage(`⚠️ Bạn không được phép sử dụng lệnh này`, event.threadID, event.messageID);
         }
           await clearWords(args, send, api);

@@ -2,7 +2,7 @@ module.exports.config = {
     name: "tile", //tỉ lệ hợp nhau
     version: "1.0.1",
     hasPermssion: 0,
-    credits: "Team Mirai",
+    credits: "SkyxManhDung",
     description: "Xem tỉ lệ hợp đôi giữa 2 người",
     commandCategory: "Box",
     usages: "[tag]",

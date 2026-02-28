@@ -2,7 +2,7 @@ module.exports.config = {
   name: "resetqtv",
   version: "1.0",
   hasPermssion: 1,
-  credits: "ReU",
+  credits: "SkyxManhDung",
   description: "Làm mới danh sách quản trị viên",
   commandCategory: "QTV",
   usages: "để trống/threadID",

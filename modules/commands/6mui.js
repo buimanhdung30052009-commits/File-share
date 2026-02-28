@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "6mui",
 	version: "1.0.0",
 	hasPermssion: 0,
-	credits: "Vtuan",
+	credits: "SkyxManhDung",
 	description: "Xem trai 6 múi",
 	commandCategory: "Ảnh",
 	usages: "",

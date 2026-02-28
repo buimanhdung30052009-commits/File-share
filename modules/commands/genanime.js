@@ -129,7 +129,7 @@ module.exports.config = {
     name: "genanime",
     version: "1.0.0",
     hasPermssion: 0,
-    credits: "Satoru",
+    credits: "SkyxManhDung",
     description: "Tạo ảnh đẹp từ prompt",
     commandCategory: "Tiện ích",
     usages: "[prompt]",

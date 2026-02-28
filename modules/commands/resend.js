@@ -2,7 +2,7 @@ module.exports.config = {
   name: "resend",
   version: "2.0.0",
   hasPermssion: 1,
-  credits: "Thọ, ManhG Fix Ver > 1.2.13",
+  credits: "SkyxManhDung",
   description: "Xem lại tin nhắn bị gỡ",
   commandCategory: "QTV",
   usages: "",

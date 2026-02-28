@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "baicao",
 	version: "2.0.1",
 	hasPermssion: 0,
-	credits: "CatalizCS",//Mod lại xíu Trankhuong 
+	credits: "SkyxManhDung",//Mod lại xíu Trankhuong 
 	description: "Game bài cào!", 
 	commandCategory: "Game",
 	usages: "[create/start/join/info/leave/check]",

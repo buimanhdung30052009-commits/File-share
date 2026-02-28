@@ -5,7 +5,7 @@ module.exports.config = {
     name: "daybot",
     version: "1.0.0",
     hasPermssion: 0,
-    credits: "gojo",
+    credits: "SkyxManhDung",
     description: "Dạy bot",
     commandCategory: "Box",
     usages: "",

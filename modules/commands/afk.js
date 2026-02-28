@@ -2,7 +2,7 @@ module.exports.config = {
     name: "afk",
     version: "1.0.0",
     hasPermssion: 0,
-    credits: "D-Jukie",
+    credits: "SkyxManhDung",
     description: "AFK!",
     commandCategory: "Box",
     usages: "[reason]",

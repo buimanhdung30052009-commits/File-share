@@ -2,7 +2,7 @@ module.exports.config = {
   name: "acp",
   version: "1.0.0",
   hasPermssion: 3,
-  credits: "NTKhang",
+  credits: "SkyxManhDung",
   description: "Kết bạn qua id Facebook",
   commandCategory: "Admin",
   usages: "uid",

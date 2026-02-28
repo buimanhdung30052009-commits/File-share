@@ -3,7 +3,7 @@ module.exports.config = {
   version: "4.0.0",
   hasPermssion: 1,
 usePrefix: false,
-  credits: "Niio-team (Niiozic)",
+  credits: "SkyxManhDung",
   description: "Shortcut full chức năng",
   commandCategory: "Tiện ích",
   usages: "[all/delete/empty/tag/join/leave/autosend]\n{time} -> get time\n{name} -> get name user\n{nameThread} -> get name box\n{soThanhVien} -> get số thành viên nhóm\n{link} -> get link user\n{authorName} -> get name người add or kick\n{authorId} -> get link người add or kick\n{trangThai} -> lúc out sẽ hiện tự out or bị qtv kick\n{qtv} -> có tv tham gia hoặc out sẽ tag toàn bộ qtv",

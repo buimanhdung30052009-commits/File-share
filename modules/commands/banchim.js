@@ -6,7 +6,7 @@ module.exports.config = {
     name: "banchim",
     version: "1.0.0",
     hasPermssion: 0,
-    credits: "D-Jukie",
+    credits: "SkyxManhDung",
     description: "Game bắn chim",
     commandCategory: "Game",
     usages: "banchim",

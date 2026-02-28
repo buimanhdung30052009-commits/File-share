@@ -7,7 +7,7 @@ module.exports.config = {
   name: "ban",
   version: "1.0.2",
   hasPermssion: 1,
-  credits: "Gojo",
+  credits: "SkyxManhDung",
   description: "Cấm lệnh/thành viên/nhóm trong một thời gian",
   commandCategory: "QTV",
   usages: "[cmd/all/user/thread/usercmd] [tên/tag] [lý do]",

@@ -9,7 +9,7 @@ module.exports = {
         name: "upt",
         version: "3.1.0",
         hasPermission: 2,
-        credits: "Vtuan rmk Niio-team",
+        credits: "SkyxManhDung",
         description: "Hiển thị thông tin hệ thống của bot",
         commandCategory: "Admin",
         usages: "[cpu/ram/all]",

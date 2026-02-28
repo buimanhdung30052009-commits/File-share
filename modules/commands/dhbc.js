@@ -6,7 +6,7 @@ module.exports.config = {
     name: "dhbc",
     version: "1.2.0",
     hasPermssion: 0,
-    credits: "D-Jukie", //thay credits hộ luôn =))
+    credits: "SkyxManhDung", //thay credits hộ luôn =))
     description: "Đuổi hình bắt chữ trên chính messenger của bạn!!!",
     commandCategory: "Game",
     usages: "[1/2]",

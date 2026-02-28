@@ -5,7 +5,7 @@ module.exports.config = {
     name: "farm",
     version: "3.0.0",
     hasPermssion: 0,
-    credits: "Gojo Satoru",
+    credits: "SkyxManhDung",
     description: "Trồng cây, chăn nuôi và nấu ăn",
     commandCategory: "Game",
     usages: "[trong/thuhoach/choan/nauan/info/kho/ban/level/bxh]",
